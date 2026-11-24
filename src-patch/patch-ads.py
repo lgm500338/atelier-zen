@@ -21,6 +21,8 @@ rep('calc(var(--sab, 0px) + 1.25rem)','calc(var(--sab, 0px) + var(--az-banner-h,
 # 2) 멍때리기: 다음 그림으로 넘어갈 때 광고 (잠들기 모드 Ce면 광고 없음)
 rep('onNextArtwork:i===`lesson`?()=>y(e=>(e+1)%po.length):je,',
     'onNextArtwork:window.__azNext(Ce,i===`lesson`?()=>y(e=>(e+1)%po.length):je),')
+# 2-2) 멍때리기 하루 이용권 버튼 (감상 화면에만)
+rep('(0,O.jsx)(_t,{artwork:Ee,','(0,O.jsx)(window.__AZPass,{sleeping:Ce,R:C,J:O}),(0,O.jsx)(_t,{artwork:Ee,')
 # 3) 컬러링 스튜디오 앞에 도안 횟수 확인
 rep('Pa=e=>window.__AZWrap(e,Pa0,C,O,tt,qe),',
     'Pa=e=>window.__AZGate(e,C,O,PaW),PaW=e=>window.__AZWrap(e,Pa0,C,O,tt,qe),')

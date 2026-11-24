@@ -1,5 +1,6 @@
 /* 멍때리는 아틀리에 — 인앱 광고 (AZAds) v2
  * - 멍때리기: 처음 2분, 이후 4분이 지나면 "다음 그림으로 넘어갈 때" 전면형 광고
+ * - 멍때리기 하루 이용권: 두 작품을 본 뒤 작은 버튼이 뜸 → 보상형 광고 1번 보면 그날 자정까지 전면형 없음 (하단 배너는 그대로)
  * - 컬러링: 새 도안 3장 무료, 그 뒤로는 보상형 광고를 보면 3장 더 (하루마다 무료 3장 다시 채움)
  * - 화면 하단 배너 (잠들기 모드에서는 어두운 테마, 끄기 버튼은 배너 위로)
  * - 광고를 못 받아오면 1분 → 2분 → 4분 간격으로 최대 3번만 다시 요청, 그 뒤엔 꼭 필요할 때만
@@ -118,14 +119,85 @@
     if (sleeping !== sleepingNow) { sleepingNow = sleeping; setTimeout(syncBanner, 0); }
     return function () {
       var args = arguments;
+      if (!sleeping) countSeen();
       var due = Date.now() >= dueAt();
-      if (sleeping || !due || !supported()) { next.apply(null, args); return; }
+      if (sleeping || passActive() || !due || !supported()) { next.apply(null, args); return; }
       if (!S.interstitial.ready) { preload('interstitial', true); next.apply(null, args); return; }
       show('interstitial', function (r) {
         if (!r.skipped) { lastAdAt = Date.now(); schedulePreload(); }
         next.apply(null, args);
       });
     };
+  };
+
+  /* ---------- 멍때리기 하루 이용권 (보상형 광고 1번 → 오늘 하루 전면형 없음) ---------- */
+  var PASS_AFTER = 2;        // 두 작품을 본 뒤 버튼 보여주기
+  var PASS_AGAIN_AFTER = 3;  // 닫으면 세 작품 뒤 한 번만 더
+  function localDay() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function passActive() { return load('az_zen_pass_v1', '') === localDay(); }
+  var seen = 0, closedAt = -1, closedTwice = false, passListeners = [];
+  function notifyPass() { passListeners.slice().forEach(function (f) { try { f(); } catch (e) {} }); }
+  function countSeen() {
+    seen++;
+    if (!passActive() && seen >= PASS_AFTER - 1) preload('rewarded'); // 버튼이 뜨기 전에 미리 불러오기
+    notifyPass();
+  }
+  function passWanted() {
+    if (passActive() || !supported() || closedTwice) return false;
+    if (closedAt < 0) return seen >= PASS_AFTER;
+    return seen >= closedAt + PASS_AGAIN_AFTER;
+  }
+
+  // 멍때리기 화면에만 붙는 작은 버튼 (화면 오른쪽 아래, 배너 위)
+  window.__AZPass = function (props) {
+    var React = props.R, J = props.J;
+    var tick = React.useState(0), setTick = tick[1];
+    var busy = React.useState(false), isBusy = busy[0], setBusy = busy[1];
+    var thanks = React.useState(false), showThanks = thanks[0], setThanks = thanks[1];
+    React.useEffect(function () {
+      var f = function () { setTick(function (n) { return n + 1; }); };
+      passListeners.push(f);
+      return function () { passListeners = passListeners.filter(function (x) { return x !== f; }); };
+    }, []);
+    React.useEffect(function () {
+      if (!showThanks) return;
+      var t = setTimeout(function () { setThanks(false); }, 3500);
+      return function () { clearTimeout(t); };
+    }, [showThanks]);
+
+    var pos = { position: 'fixed', right: 14, bottom: 'calc(var(--az-banner-h, 0px) + env(safe-area-inset-bottom, 0px) + 14px)', zIndex: 41, maxWidth: 'calc(100% - 28px)' };
+    if (showThanks) {
+      return J.jsx('div', { style: Object.assign({}, pos, { padding: '10px 16px', borderRadius: 999, fontSize: 13, color: '#44403c', background: 'rgba(255,255,255,.96)', border: '1px solid #e7e5e4', boxShadow: '0 6px 20px rgba(0,0,0,.08)' }),
+        children: '🌙 오늘은 광고 없이 편하게 멍때리세요' });
+    }
+    if (props.sleeping || !passWanted()) return null;
+
+    var ready = S.rewarded.ready;
+    function watch() {
+      if (isBusy) return;
+      if (!S.rewarded.ready) { preload('rewarded', true); setTimeout(function () { setTick(function (n) { return n + 1; }); }, 1500); return; }
+      setBusy(true);
+      show('rewarded', function (r) {
+        setBusy(false);
+        if (r.rewarded) { save('az_zen_pass_v1', localDay()); setThanks(true); }
+        notifyPass();
+      });
+    }
+    function close(e) {
+      e.stopPropagation();
+      if (closedAt >= 0) closedTwice = true;
+      closedAt = seen;
+      notifyPass();
+    }
+    return J.jsxs('div', {
+      style: Object.assign({}, pos, { display: 'flex', alignItems: 'center', gap: 2, padding: '4px 4px 4px 14px', borderRadius: 999, background: 'rgba(255,255,255,.96)', border: '1px solid #e7e5e4', boxShadow: '0 6px 20px rgba(0,0,0,.08)', animation: 'azPassIn .6s ease' }),
+      children: [
+        J.jsx('style', { children: '@keyframes azPassIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}' }),
+        J.jsx('button', { onClick: watch, style: { background: 'none', border: 0, padding: '6px 2px', fontSize: 13, color: '#047857', fontWeight: 600, textAlign: 'left', lineHeight: 1.35 },
+          children: isBusy ? '광고 여는 중…' : (ready ? '🌙 광고 한 번 보고 오늘 하루 편하게 멍때리기' : '🌙 광고 준비 중이에요 · 잠시 후 눌러 주세요') }),
+        J.jsx('button', { onClick: close, 'aria-label': '닫기', style: { background: 'none', border: 0, width: 30, height: 30, borderRadius: 999, fontSize: 16, color: '#a8a29e', flexShrink: 0 }, children: '×' })
+      ]
+    });
   };
 
   /* ---------- 하단 배너 ---------- */
