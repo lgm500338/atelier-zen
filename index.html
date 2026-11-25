@@ -1114,7 +1114,8 @@
   var AD_IDS = {
     interstitial: 'ait.v2.live.03fbbfe641a7434e', // 멍때리기_전면형
     rewarded: 'ait.v2.live.e4344b2ea1e64c56',     // 새도안_보상형
-    banner: 'ait.v2.live.867ddb114a904fea'        // 멍때리기_배너 (하단 고정)
+    banner: 'ait.v2.live.867ddb114a904fea',       // 멍때리기_배너 (하단 고정)
+    zenReward: 'ait.v2.live.0ae0c5075e434008'     // 멍때리기_보상형 (하루 이용권)
   };
   var FIRST_AD_MS = 2 * 60 * 1000;   // 첫 전면형까지 2분
   var NEXT_AD_MS = 4 * 60 * 1000;    // 그 뒤 4분 간격
@@ -1142,7 +1143,7 @@
 
   /* ---------- 전면형·보상형: 불러오기·보여주기 ---------- */
   function mk() { return { ready: false, loading: false, fails: 0, retryTimer: 0, lastTry: 0 }; }
-  var S = { interstitial: mk(), rewarded: mk() };
+  var S = { interstitial: mk(), rewarded: mk(), zenReward: mk() };
   var showing = false;
   function sdk() { return window.__AZAdsSDK || null; }
   function supported() {
@@ -1239,7 +1240,7 @@
   function notifyPass() { passListeners.slice().forEach(function (f) { try { f(); } catch (e) {} }); }
   function countSeen() {
     seen++;
-    if (!passActive() && seen >= PASS_AFTER - 1) preload('rewarded'); // 버튼이 뜨기 전에 미리 불러오기
+    if (!passActive() && seen >= PASS_AFTER - 1) preload('zenReward'); // 버튼이 뜨기 전에 미리 불러오기
     notifyPass();
   }
   function passWanted() {
@@ -1272,12 +1273,12 @@
     }
     if (props.sleeping || !passWanted()) return null;
 
-    var ready = S.rewarded.ready;
+    var ready = S.zenReward.ready;
     function watch() {
       if (isBusy) return;
-      if (!S.rewarded.ready) { preload('rewarded', true); setTimeout(function () { setTick(function (n) { return n + 1; }); }, 1500); return; }
+      if (!S.zenReward.ready) { preload('zenReward', true); setTimeout(function () { setTick(function (n) { return n + 1; }); }, 1500); return; }
       setBusy(true);
-      show('rewarded', function (r) {
+      show('zenReward', function (r) {
         setBusy(false);
         if (r.rewarded) { save('az_zen_pass_v1', localDay()); setThanks(true); }
         notifyPass();
