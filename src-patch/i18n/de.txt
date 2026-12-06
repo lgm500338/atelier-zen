@@ -1,0 +1,565 @@
+0|Atelier Zen – Achtsames Zeichnen & entspannendes Ausmalen
+1|Achtsam zeichnen & ausmalen
+2|© 2026 IdeaFusionLab. All rights reserved.
+3|{1} {0}
+4|Mein Foto · {1}.{0}.
+5|Fertig!
+6|Wenn es dir gefällt, bewahre es in deiner Sammlung auf
+7|{0} / {1} Felder
+8|Dieses Feld hat Farbe {0}
+9|Einsteiger (entspannt)
+10|Fortgeschritten (Detail-Meister)
+11|Mittel (Eintauchen)
+12|Skizzenbuch meiner Fotos
+13|Persönliches Album
+14|Dein Foto ist jetzt eine Malen-nach-Zahlen-Vorlage. Folge den Zahlen oder male frei.
+15|01. Umriss-Skizze deines Fotos
+16|02. Klares Aquarell in den Fotofarben
+17|Die Zahlen-Vorlage konnte nicht erstellt werden. Bitte nutze freies Ausmalen.
+18|Rückgängig
+19|Restfelder finden
+20|In Sammlung speichern
+21|Deine Zahlen-Vorlage wird vorbereitet…
+22|Neu ausmalen
+23|Noch einmal tippen zum Löschen
+24|Zahl wählen und passende Felder antippen · Mit zwei Fingern zoomen
+25|Diese Farbe ist fertig
+26|Der Speicher ist voll. Bitte räume dein Skizzenbuch auf.
+27|In deiner Sammlung gespeichert
+28|Nach Zahlen
+29|Frei
+30|Sieh dir eine kurze Werbung an, um {0} weitere neue Vorlagen auszumalen. Morgen gibt es wieder Gratis-Vorlagen.
+31|Werbung ansehen für {0} Vorlagen
+32|🌙 Heute ganz ohne Werbung abschalten
+33|Werbung wird geöffnet…
+34|🌙 Einmal Werbung ansehen und den ganzen Tag ohne Werbung abschalten
+35|🌙 Werbung lädt · Bitte gleich noch einmal tippen
+36|Schließen
+37|Du hast alle Gratis-Vorlagen von heute ausgemalt
+38|Werbung lädt · Bitte gleich noch einmal tippen
+39|Zurück zum Abschalten
+40|Bach · Präludium C-Dur
+41|Satie · Gymnopédie Nr. 1
+42|Beethoven · Für Elise
+43|Pachelbel · Kanon
+44|Chopin · Prélude Op. 28 Nr. 4
+45|Ansehen
+46|Zen-Galerie
+47|Ausmalen
+48|Mal-Studio
+49|Skizzenbuch
+50|Mein Skizzenbuch
+51|Meditationsmusik an/aus
+52|Ton an/aus
+53|Vorlage aus meinem Foto
+54|Foto
+55|Neue Vorlage erstellen
+56|Neu
+57|Klassische Musik aus
+58|Klassische Musik an
+59|Ton an
+60|Bleistift-ASMR stumm
+61|Ca.
+62| Min.
+63|Fertig
+64|Wird gezeichnet
+65|Vorheriges Bild
+66|Nächstes Bild
+67|Pause
+68|Nochmal ansehen
+69|Weiter ansehen
+70|Von vorn ansehen
+71|Nächste Lektion automatisch
+72|Endlos abschalten (automatisch weiter)
+73|Selbst ausmalen
+74|Aquarell
+75|Malerei
+76|Klare, feuchte Farbverläufe
+77|Jede Schicht legt sich über die andere und erzeugt tiefe, transparente Schatten (Lasur).
+78|Klarer Verlauf
+79|Pinselgröße
+80|Farbstärke / Wasser
+81|Öl
+82|Dicke 3D-Impasto-Struktur
+83|Glanzlichter lassen die typische Struktur der Ölmalerei plastisch wirken.
+84|Plastische Struktur
+85|Ölpinselgröße
+86|Farbschichtdicke
+87|Acryl
+88|Kräftige Farben & Pinselstruktur
+89|Trocknet schnell, deckt den Untergrund sauber ab und hinterlässt feine Kunsthaarspuren.
+90|Pinselstruktur
+91|Flachpinselgröße
+92|Deckkraft
+93|Buntstift
+94|Zeichnen
+95|Knisternde Papierstruktur
+96|Wachsbuntstiftstriche über die Papierstruktur für sanfte, poetische Verläufe.
+97|Papier-ASMR
+98|Minenstärke
+99|Druck
+100|Ölpastell
+101|Cremig weiche Verwischung
+102|Dick und weich wie Wachsmalkreide, für ein warmes Gefühl.
+103|Cremiges Pulver
+104|Pastellgröße
+105|Pulverdichte
+106|Alkoholmarker
+107|Halbtransparente Keilspitze
+108|Eine breite 45°-Spitze wie bei Designmarkern füllt Flächen sauber und unkompliziert.
+109|Illustrationsspitze
+110|Spitzenbreite
+111|Tintentransparenz
+112|Airbrush
+113|Verträumte Sprühnebel-Verläufe
+114|Feine, weiche Partikel für Abendhimmel, zartes Rouge und Lichtschein.
+115|Sprühnebel
+116|Sprühradius
+117|Sprühdichte / Druck
+118|Feiner Fineliner
+119|Klare Tusche & Schraffur
+120|Feine Pigmentliner-Linien für Details, Kreuzschraffur und deine Signatur.
+121|Scharfe Tinte
+122|Federbreite
+123|Tintenstärke
+124|Wischer
+125|Studio
+126|Kanten sanft verwischen
+127|Wie ein Wassertankpinsel oder Wischer verbindet er die Kanten der Farben sanft.
+128|Sanft mischen
+129|Wischradius
+130|Mischstärke
+131|Fläche füllen
+132|Innerhalb der Linien mit einem Tipp füllen
+133|Füllt jede Fläche schnell und sauber, ohne über die Umrisse zu gehen.
+134|Smarte Füllung
+135|Toleranz
+136|Deckkraft
+137|Radierer
+138|Radiert Farbe, behält die Skizze
+139|Entfernt nur die Farbe und schützt die schwarzen Skizzenlinien.
+140|Zurücksetzen
+141|Radierergröße
+142|Radierstärke
+143|Empfohlene Palette
+144|Aquarell-Landschaft
+145|Monets Seerosen
+146|Van Goghs Nacht
+147|Botanische Ruhe
+148|{0}-ausmalen.png
+149|Der Speicher ist voll. Bitte lösche ältere Werke aus deinem Skizzenbuch.
+150|Rückgängig
+151|Wiederholen
+152|Mein Ausmalen als Speed-Painting abspielen
+153|Abspielen
+154|Werk herunterladen
+155|Zeitraffer läuft...
+156|Umrissschutz aktiv
+157|Verkleinern
+158|Zoom zurücksetzen
+159|Vergrößern
+160|In deiner Sammlung gespeichert!
+161|Eigene Farbe wählen
+162|Werkzeuge
+163| Werkzeuge
+164|Alle
+165|Weitere Paletten nach Thema
+166|Zurück
+167|Weiter
+168|Ansehen
+169|Ausmalen
+170|{0}-werk.jpg
+171|Mein Skizzenbuch & fertige Werke
+172|Sammle deine liebevoll ausgemalten Werke und bewahre sie in hoher Qualität auf.
+173|Noch keine fertigen Werke gespeichert
+174|Wähle eine Vorlage, male sie im Mal-Studio aus und tippe auf [In Sammlung speichern], um deine eigene Galerie zu füllen.
+175|Herunterladen
+176|Aus Sammlung löschen
+177|01. Federskizze meines Fotos
+178|02. Klare Aquarell-Untermalung aus dem Foto
+179|{0} (Fotoskizze)
+180|Mittel (freies Ausmalen)
+181|Dein Foto ist jetzt eine Federskizze zum Ausmalen. Fülle sie mit deinen Farben.
+182|Dein Foto wird nur auf deinem Handy zum Bild
+183|Mein Foto in eine Ausmalvorlage verwandeln
+184|Wähle ein Foto von Reisen, deinem Zuhause, Blumen oder Haustieren. Wir machen daraus eine Malen-nach-Zahlen-Vorlage.
+185|Anderes Foto wählen
+186|Foto hierher ziehen oder klicken
+187|JPG, PNG und WebP werden unterstützt
+188|Schwierigkeit
+189|Leicht · Große Felder
+190|Normal
+191|Detailliert · Kleine Felder
+192|Umriss-Empfindlichkeit
+193|Kontrast
+194|Klare Aquarell-Untermalung aus den Fotofarben erzeugen
+195|Abbrechen
+196|Wird umgewandelt...
+197|Skizze entspannt ansehen
+198|Jetzt ausmalen
+199|01. Den Fluchtpunkt setzen
+200|Setze zuerst einen Punkt am Ende der Gasse. Laufen alle Mauer- und Dachlinien darauf zu, entsteht Tiefe.
+201|02. Mauern und geschwungene Traufen
+202|Zeichne Hanok-Dächer hinter die Mauer. Hebe die Traufenspitzen leicht an – so entsteht die elegante Hanok-Kurve.
+203|03. Dachziegel und Steinmauer
+204|Du musst nicht jeden Ziegel zeichnen: Wiederhole kurze senkrechte Striche in gleichem Abstand. Unter der Mauer Steine versetzt stapeln.
+205|04. Erste Farbe für Himmel und Namsan
+206|Beim Aquarell beginnt man mit der größten, hellsten Fläche: dem Himmel. Viel Wasser für einen hellen Ton, oben etwas dunkler.
+207|05. Weiße Wände und Steinmauer
+208|Lass für die Hanok-Wände das Papierweiß stehen, nur mit einem Hauch warmem Elfenbein. Die Steinmauer unten in warmem Graubraun.
+209|06. Tuschefarbene Ziegeldächer
+210|Etwas Blau ins Grau gemischt ergibt einen klaren Tuscheton. Nach dem Trocknen noch eine Schicht für mehr Tiefe.
+211|07. Schatten für Tiefe
+212|Unter den Traufen ist es am dunkelsten. Schatten auf der lichtabgewandten Mauer (rechts) machen die Gasse plastisch.
+213|08. Kakibaum und Abschluss
+214|Zum Schluss eine Akzentfarbe! Orange Kakis bringen Leben in die graue Gasse. Die dunkelste Farbe kommt immer zuletzt.
+215|Hanok-Gasse in Bukchon
+216|Aquarell-Landschaft
+217|Mit dem Fluchtpunkt Tiefe schaffen und die Hanok-Gasse mit geschwungenen Traufen und tuschefarbenen Ziegeln vollenden.
+218|01. Horizont und Silhouette von Seongsan
+219|Ziehe zuerst den Horizont. Der Seongsan Ilchulbong hat einen zackigen Kraterrand wie eine Krone.
+220|02. Steinmauer und Rapsfeld
+221|Zeichne die vordere Mauer aus runden Steinen verschiedener Größe. Kleinere Steine weiter hinten erzeugen Tiefe.
+222|03. Himmelsverlauf
+223|Nass-in-Nass: Papier zuerst befeuchten, dann Blau hineintropfen – es verläuft weich ohne Kanten. Am Horizont ein zartes Pfirsich.
+224|04. Schichten des Meeres von Jeju
+225|Fernes Meer in tiefem Marineblau, näher ein helles Jadegrün. Dieser Wechsel macht das Wasser von Jeju so klar.
+226|05. Grüne Hänge und Fels
+227|Führe den Pinsel entlang der Grate von oben nach unten – so entsteht die zerfurchte Felsstruktur.
+228|06. Gelbes Rapsfeld
+229|Gelb großflächig auftragen und vor dem Trocknen Hellgrün hineintupfen. Die Farben verlaufen zu einem natürlichen Blumenfeld.
+230|07. Poröse Basaltmauer
+231|Jejus Steinmauern sind aus löchrigem Basalt. Dunkelgrau malen und die Löcher mit noch dunkleren Tupfen setzen.
+232|08. Weiße Wellen und Abschluss
+233|Für Wellen das Papier weiß lassen oder am Ende leichte weiße Linien ziehen. Und ein Sonnenfleck auf den Felsen!
+234|Seongsan Ilchulbong & Raps auf Jeju
+235|Ein Nass-in-Nass-Himmel, ein Meer, das Schicht für Schicht tiefer wird, gelber Raps und Basaltmauern.
+236|01. Komposition mit Kohle
+237|Horizont etwas unter der Mitte, die Sonne oben rechts. Boote vorne groß, nach hinten kleiner.
+238|02. Nebliger Morgenhimmel
+239|Monet malte den „Eindruck des Lichts“ statt der Form. Bedecke zuerst den oberen Teil mit blaugrauem Nebel.
+240|03. Orange sickert in den Himmel
+241|Setze Orange und Rosa in den Himmel, als sickere Morgenlicht hinein. Nicht mischen, sondern nebeneinander setzen.
+242|04. Kurze Striche fürs Wasser
+243|Für das Wasser kurze waagerechte Striche nebeneinander. Das Auge mischt die Farben auf der Leinwand, nicht die Palette – das ist Impressionismus.
+244|05. Verschwommene Masten im Hafen
+245|Ferne Boote und Schornsteine unscharf malen. Je weiter weg, desto näher an der Himmelsfarbe – „Luftperspektive“.
+246|06. Kleine, aber kräftige Sonne
+247|Die Sonne ist klein, aber am intensivsten! Das kühle Grau ringsum lässt das Orange leuchten. Das nennt man „Komplementärkontrast“.
+248|07. Sonnenlicht auf dem Wasser
+249|Setze unterbrochene orange Striche direkt unter die Sonne. Die kurzen Linien werden zu glitzernden Wellen.
+250|08. Kleine Ruderboote
+251|Die dunkelsten Boote kommen zuletzt. Wer Dunkles zuerst malt, macht die Farben ringsum trüb.
+252|Monets „Impression, Sonnenaufgang“ nachmalen
+253|Klassische Ölmalerei
+254|Das Bild, das dem Impressionismus seinen Namen gab. Male das Morgenlicht im Hafen mit kurzen Strichen und Komplementärkontrast.
+255|01. Kräftige Pinselstift-Umrisse
+256|Pop-Art lebt von kräftigen, klaren schwarzen Umrissen wie im Comic. Zeichne Haare → Gesicht → Augen, Nase, Mund.
+257|02. Hintergrund in Grundfarben
+258|Pop-Art nutzt flache, ungemischte Grundfarben. Fülle das Bild mit Farbflächen und Mustern statt Verläufen.
+259|03. Große Haarmasse
+260|Male die Haare als eine große Form und zeige ihren Schwung mit ein paar schwarzen Kurven.
+261|04. Haut und Ben-Day-Punkte
+262|Das Pop-Art-Symbol: „Ben-Day-Punkte“! Gleichmäßige Punkte wie im Druckraster ergeben den Hautton. Lichtenstein liebte diese Technik.
+263|05. Große Augen und rote Lippen
+264|Augen groß und klar, Wimpern mit wenigen kräftigen Strichen. Die Lippen flächig in einem einzigen Rot.
+265|06. Eine Träne
+266|In der Pop-Art ist Übertreibung das Herz des Gefühls. Eine große Träne erzählt die ganze Geschichte.
+267|07. Umrisse nachziehen
+268|Nach dem Ausmalen die schwarzen Umrisse noch einmal nachziehen. Das Bild wird klar und kraftvoll wie ein gedruckter Comic.
+269|08. Sprechblase
+270|Zum Schluss eine Sprechblase! Ein kurzer Satz gibt dem Bild eine Geschichte.
+271|Weinendes Comic-Mädchen
+272|Pop-Art & Moderne
+273|Kräftige Umrisse, Grundfarben, Ben-Day-Punkte und eine Sprechblase – Pop-Art-Techniken auf einem Bild.
+274|Sommerhimmel hinter Stromleitungen
+275|Nachmittag mit Schäfchenwolken
+276|Unter Kirschblüten
+277|Frühlingswind und Blütenblätter
+278|Nachmittag am Fenster
+279|Am Fenster des Klassenzimmers
+280|Wind auf dem Dach
+281|Dach nach der Schule
+282|Nacht der Sternschnuppen
+283|Im Mondlicht
+284|Bahnsteig auf dem Land
+285|Warten auf den Zug
+286|01. Gesicht und Hals
+287|02. Augen und Ausdruck
+288|03. Haare
+289|04. Kleidung
+290|05. Accessoires
+291|06. Hintergrund
+292|07. Rahmen
+293|Anime
+294|Linienzeichnung im Anime-Stil. Jedes Mal entstehen eine neue Figur und ein neuer Hintergrund.
+295|Landbahnhof
+296|Kleiner Haltepunkt
+297|Halt an den Gleisen
+298|Kleiner Hafen
+299|Steg der Fischerboote
+300|Hafenstädtchen
+301|Hügeldorf am Meer
+302|Hangweg mit Meerblick
+303|Bergkamm
+304|Bergpfad in den Wolken
+305|Weg über ferne Berge
+306|Kneipengasse
+307|Gasse mit Laternen
+308|Alte Einkaufsstraße
+309|Großer Baum auf dem Feld
+310|Einsamer Baum auf dem Hügel
+311|Grashügel
+312|Waldpfad
+313|Weg zwischen Bäumen
+314|Tiefer Wald
+315|Hügel mit Leuchtturm
+316|Leuchtturm am Meer
+317|Leuchtturm auf der Klippe
+318|Ruderboot am Ufer
+319|Ruhiges Flussufer
+320|Fluss mit Brücke
+321|Leeres Klassenzimmer
+322|Klassenzimmer nach der Schule
+323|Fensterplatz
+324|Hof eines alten Hauses
+325|Altes Haus mit Kakibaum
+326|Hof mit Tonkrügen
+327|Treppengasse
+328|Treppenweg am Hang
+329|Katzentreppe
+330|an einem klaren Tag
+331|im Sonnenschein
+332|an einem Sommernachmittag
+333|unter Schäfchenwolken
+334|bei Sonnenuntergang
+335|in der Dämmerung
+336|im Regen
+337|mit Regenrauschen
+338|im Mondlicht
+339|in einer Sternennacht
+340|im Schneefall
+341|im ersten Schnee
+342|an einem windigen Tag
+343|in einer sanften Brise
+344|ein Kind
+345|ein Junge auf dem Fahrrad
+346|eine Oma
+347|eine Katze
+348|ein Welpe
+349|zwei Menschen, die nebeneinander gehen
+350|zwei Freunde
+351|ein Kind und eine Katze
+352|ein Mädchen
+353|01. Ort und Gebäude
+354|02. Ferne Landschaft
+355|03. Bäume und Gras
+356|04. Menschen und Tiere
+357|05. Kleine Details
+358|06. Himmel und Wetter
+359|Auch zu sehen: {0}.
+360|{0} – eine Landschaft.{1} Ort, Wetter und Figuren werden jedes Mal neu kombiniert.
+361|Lotus
+362|Sonnenschein
+363|Wellen
+364|Schneeflocke
+365|Sternenlicht
+366|Blütenblatt
+367|Wind
+368|Mondlicht
+369|01. Mittelkreis und Hilfsringe
+370|0{0}. Ring {1}
+371|0{0}. Äußere Blütenblätter
+372|{0}-Mandala
+373|Mandala
+374|Ein Mandala mit Mustern, die sich im Kreis wiederholen. Male in Ruhe von innen nach außen.
+375|Jogakbo (Patchwork)
+376|Jogakbo ist koreanisches Patchwork aus Stoffresten. Male jedes Stück in einer anderen Farbe.
+377|Chilbo-Muster
+378|Chilbo besteht aus sich endlos überschneidenden Kreisen und steht für nie endendes Glück.
+379|Blumengittertür
+380|Blumengitter, geschnitzt in Tempel- und Hanok-Türen. Male die Blumen zwischen dem Gitter aus.
+381|Dancheong
+382|Dancheong schmückt die Traufen von Palästen und Tempeln. Mit den fünf traditionellen Farben (Blau, Rot, Gelb, Weiß, Schwarz) wirkt es besonders schön.
+383|01. In große Stoffteile teilen
+384|02. Nähte und kleine Teile
+385|01. Äußerer Rahmen
+386|02. Überlappende Kreise
+387|03. Blümchen in den Kreisen
+388|01. Türrahmen und Gitter
+389|02. Eine Blume an jeder Kreuzung
+390|03. Staubgefäße in den Lücken
+391|01. In Bänder teilen
+392|Lotusmotiv
+393|Perlenmuster
+394|Sägezahnmuster
+395|Rautenband
+396|Koreanische Muster
+397|01. Raumperspektive und Wände
+398|02. Möbel und Deko
+399|03. Rahmen
+400|Sonniges Wohnzimmer
+401|Gemütliche Sofaecke
+402|Wohnzimmer am Nachmittag
+403|Lesesessel
+404|Ruhesessel am Fenster
+405|Stille Ecke im Arbeitszimmer
+406|Gemischt
+407|Interieur
+408|Natur
+409|Skizze · {0}
+410|Eine gemütliche Zimmerecke in Bleistift. Achte darauf, wie die Perspektivlinien in einem Punkt zusammenlaufen.
+411|{0} (Skizze)
+412|Nur die Bleistift-Vorzeichnung, noch ohne Farbe.
+413|Botanik & Natur
+414|Skizze
+415|Klarer Nachmittag
+416|Bewölkter Morgen
+417|Frühsommer
+418|01. Bleistift-Vorzeichnung (Haus und Bäume)
+419|02. Erste klare Farbe für Himmel und Boden
+420|03. Haus und Bäume kolorieren
+421|04. Schatten für Tiefe
+422|05. Wolken und Blüten zum Schluss
+423|Waldhütte · {0}
+424|Eine kleine ländliche Szene, die lebendig wird, wenn sich klare Farbe über die Skizze ausbreitet.
+425|01. Häuser mit Bleistift aufreihen
+426|02. Erste Farbe für Himmel und Straße
+427|03. Jedes Haus eine andere Wandfarbe
+428|04. Dunkle Fenster und Hausschatten
+429|05. Warmes Licht und Blumenkästen
+430|Ladengasse · {0}
+431|Eine Gasse im europäischen Stil mit Markisen und Laternen zwischen Häuserreihen.
+432|01. Hügel, Häuser und Boote
+433|02. Verlauf von Himmel und Meer
+434|03. Grüne Hügel und bunte Dächer
+435|04. Spiegelungen im Wasser
+436|05. Glitzernde Wellen
+437|Hafenort am Hang · {0}
+438|Häuser, die sich am Hang drängen, und kleine Boote auf dem Meer.
+439|01. Brücke und Ufer
+440|02. Erste Farbe für Himmel und Fluss
+441|03. Steinbrücke und Bäume
+442|04. Schatten unter dem Bogen und Spiegelungen
+443|05. Glitzern auf dem Wasser
+444|Steinbrücke über dem Fluss · {0}
+445|Eine alte Steinbrücke, deren Bögen sich im Fluss spiegeln.
+446|Rosa
+447|Gelb
+448|Lila
+449|Zinnoberrot
+450|Weiß
+451|Himmelblau
+452|Gänseblümchen
+453|Tulpe
+454|Rose
+455|Mohn
+456|01. Blüte und Blattadern mit feinem Stift
+457|02. Zarter Wasserverlauf im Hintergrund
+458|03. Erste Farbe für Blüten und Blätter
+459|04. Schichten für Plastizität
+460|05. Staubgefäße und Tautropfen
+461|{1} in {0}
+462|Eine botanische Illustration mit klaren Farbschichten über feinen Federlinien.
+463|01. Vase und Strauß
+464|02. Klarer Grund für Wand und Tisch
+465|03. Blumen, Blätter und Vase kolorieren
+466|04. Schatten und überlappende Blüten
+467|05. Glasglanz und Staubgefäße
+468|Vase am Fenster
+469|Ein Strauß gemischter Blumen in klarem Aquarell.
+470|01. Runde Zweige und Blätter
+471|02. Sanfter Hintergrundverlauf
+472|03. Zwei Grüntöne für die Blätter
+473|04. Schatten an Beeren und Blättern
+474|05. Licht auf den Beeren
+475|Grüner Blätterkranz
+476|Ein Kranz aus geflochtenen Blättern und kleinen Beeren.
+477|Orangefarbener Sonnenuntergang
+478|Rosa Abend
+479|Goldene Dämmerung
+480|01. Horizont und Sonne mit Kohle
+481|02. Himmel in dicken Bändern
+482|03. Untergehende Sonne und Schein
+483|04. Wellenstriche im Meer
+484|05. Bootsschatten und glitzerndes Wasser
+485|Meer · {0}
+486|Ein Ölbild von Abendhimmel und wogendem Meer in dicken, geschichteten Strichen.
+487|Weizenfeld im Wind
+488|Lavendelfeld
+489|Grünes Gerstenfeld
+490|01. Hügel und Bäume mit Kohle
+491|02. Wirbelnder Himmel
+492|03. Grün der fernen Hügel
+493|04. Striche für das wogende Feld
+494|05. Zypresse und kleine Blumen
+495|Ein Feld, das sich unter einem wirbelnden Himmel im Wind wiegt, in kurzen Pinselstrichen.
+496|01. Hügel, Dorf und Sterne mit Kohle
+497|02. Wirbelnde Striche am Nachthimmel
+498|03. Gelb leuchtender Mond und Sterne
+499|04. Schlafendes Dorf und Hügel
+500|05. Erleuchtete Fenster und Zypresse
+501|Nacht der wirbelnden Sterne
+502|Inspiriert von Van Gogh: ein leuchtender Nachthimmel in wirbelnden Pinselstrichen.
+503|Morgengrauen
+504|Mittag
+505|Herbst
+506|01. Berge und Seeufer mit Kohle
+507|02. Klare Himmelsstriche
+508|03. Gestaffelte Berge
+509|04. Bergspiegelung im See
+510|05. Kiefern am Ufer und Wasserlicht
+511|Stiller See · {0}
+512|Ein Landschafts-Ölbild eines ruhigen Sees, der die Berge spiegelt.
+513|01. Kräftige schwarze Umrisse
+514|02. Leuchtende Strahlen in Grundfarben
+515|03. Rasterpunkte setzen
+516|04. Explosionsblase
+517|05. Große Buchstaben: BAM!
+518|{0}-Pop-Art
+519|Comic-Pop-Art mit einer Explosionsblase über einem Strahlenmuster.
+520|01. Panels und kräftige Umrisse
+521|02. Jedes Panel eine Grundfarbe
+522|03. Rastermuster
+523|04. Icons kolorieren und umranden
+524|05. Ein Wort in der Blase
+525|Pop-Art-Sticker mit {0} Panels
+526|Comic-Panels mit Pop-Icons wie Herzen, Lippen und Blitzen.
+527|01. Kräftige Umrisse
+528|02. Hintergrund in Grundfarbe
+529|03. Große Rasterpunkte
+530|04. Haupt-Icon
+531|05. Sprechblasen-Text
+532|{0} — Pop-Objekt
+533|Ein Pop-Art-Poster mit einem großen Icon über großen Rasterpunkten.
+534|Einsteiger
+535|Mittel
+536|Fortgeschritten
+537|Neue Vorlage erstellen
+538|Mandala-Vorlagen
+539|Koreanische Muster
+540|Male in Ruhe Muster aus, die sich im Kreis wiederholen
+541|Jogakbo · Chilbo · Blumengitter · Dancheong
+542|Botanik
+543|Pop-Art
+544|Zufällig
+545|Abschalten
+546|Zusehen & lernen
+547|Schlafmodus aus · {0}
+548|Schlafmodus
+549|Sieh zu, wie ein Bild langsam entsteht – mit der Technik des Künstlers bei jedem Schritt. Eine Lektion dauert etwa 3–4 Minuten.
+550|Lektionen
+551|Wähle eine Lektion
+552|{0} · ca. {1} Min.
+553|Vorlage aus meinem Foto
+554|Anderes Bild ansehen
+555|Bisher gesehene Bilder
+556|Sieh sie dir nochmal an oder male deine Lieblinge aus
+557|Meine Fotoskizzen
+558|Welche Vorlage möchtest du ausmalen?
+559|Gesehene Bilder
+560|Hinweis schließen
+561|Schlafmodus ·
+562|übrig
+563|Schlafmodus aus
+564|Der Bildschirm wird dunkel und ein Bild entsteht langsam mit leisem Bleistiftrascheln. Wenn die Zeit um ist, wird der Ton allmählich leiser und verstummt.

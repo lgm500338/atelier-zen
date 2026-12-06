@@ -1,0 +1,565 @@
+0|Atelier Zen – Menggambar Santai & Mewarnai Antistres
+1|Menggambar & mewarnai dengan tenang
+2|© 2026 IdeaFusionLab. All rights reserved.
+3|{1} {0}
+4|Fotoku · {1}/{0}
+5|Selesai!
+6|Kalau suka, simpan di koleksimu
+7|{0} / {1} kotak
+8|Kotak ini warna nomor {0}
+9|Pemula (santai)
+10|Mahir (ahli detail)
+11|Menengah (larut)
+12|Buku Sketsa Fotoku
+13|Album Pribadi
+14|Fotomu sudah jadi gambar mewarnai sesuai nomor. Ikuti nomornya atau warnai sesukamu.
+15|01. Sketsa Garis Fotoku
+16|02. Cat Air Jernih dengan Warna Foto
+17|Gambar bernomor tidak bisa disiapkan. Silakan pakai mewarnai bebas.
+18|Urungkan
+19|Cari sisa kotak
+20|Simpan ke Koleksi
+21|Menyiapkan gambar bernomor…
+22|Warnai Ulang
+23|Ketuk sekali lagi untuk menghapus
+24|Pilih nomor lalu ketuk kotak yang sama · Cubit untuk memperbesar
+25|Warna ini sudah selesai
+26|Penyimpanan penuh. Rapikan buku sketsamu.
+27|Tersimpan di koleksimu
+28|Sesuai Nomor
+29|Bebas
+30|Tonton iklan singkat untuk mewarnai {0} gambar baru lagi. Gambar gratis terisi lagi besok.
+31|Tonton iklan untuk {0} gambar lagi
+32|🌙 Hari ini santai tanpa iklan
+33|Membuka iklan…
+34|🌙 Tonton 1 iklan, santai tanpa iklan seharian
+35|🌙 Iklan sedang dimuat · Ketuk lagi sebentar lagi
+36|Tutup
+37|Semua gambar gratis hari ini sudah kamu warnai
+38|Iklan sedang dimuat · Ketuk lagi sebentar lagi
+39|Kembali bersantai
+40|Bach · Prelude dalam C Mayor
+41|Satie · Gymnopédie No. 1
+42|Beethoven · Für Elise
+43|Pachelbel · Canon
+44|Chopin · Prelude Op. 28 No. 4
+45|Lihat
+46|Galeri Zen
+47|Mewarnai
+48|Studio Mewarnai
+49|Buku Sketsa
+50|Buku Sketsaku
+51|Musik meditasi nyala/mati
+52|Suara nyala/mati
+53|Buat gambar dari fotoku
+54|Foto
+55|Buat gambar baru
+56|Baru
+57|Matikan musik klasik
+58|Nyalakan musik klasik
+59|Nyalakan suara
+60|Bisukan ASMR pensil
+61|Sekitar
+62| mnt
+63|Selesai
+64|Menggambar
+65|Karya sebelumnya
+66|Karya berikutnya
+67|Jeda
+68|Tonton lagi
+69|Lanjutkan
+70|Tonton dari awal
+71|Putar pelajaran berikutnya
+72|Santai terus (otomatis lanjut)
+73|Warnai gambar ini
+74|Cat Air
+75|Lukisan
+76|Gradasi bening dan basah
+77|Setiap lapisan menumpuk dan menciptakan bayangan bening yang dalam (glazing).
+78|Gradasi Bening
+79|Ukuran Kuas
+80|Kepekatan Cat / Air
+81|Cat Minyak
+82|Tekstur impasto 3D yang tebal
+83|Kilau cat yang timbul menampilkan tekstur khas lukisan minyak.
+84|Tekstur Timbul
+85|Ukuran Kuas Minyak
+86|Ketebalan Cat
+87|Akrilik
+88|Warna cerah & tekstur kuas
+89|Cepat kering, menutup warna dasar dengan bersih, meninggalkan jejak kuas sintetis halus.
+90|Tekstur Kuas
+91|Ukuran Kuas Pipih
+92|Daya Tutup
+93|Pensil Warna
+94|Gambar
+95|Tekstur serat kertas yang terasa
+96|Goresan pensil lilin di atas serat kertas untuk gradasi lembut dan puitis.
+97|ASMR Kertas
+98|Ukuran Ujung Pensil
+99|Tekanan
+100|Krayon Minyak
+101|Usapan lembut seperti krim
+102|Goresan tebal dan empuk seperti krayon, memberi kesan hangat.
+103|Serbuk Krim
+104|Ukuran Krayon
+105|Kepadatan Serbuk
+106|Spidol Alkohol
+107|Ujung miring semi-transparan
+108|Ujung lebar 45° seperti spidol desain, mengisi area dengan rapi tanpa ribet.
+109|Ujung Ilustrasi
+110|Lebar Ujung
+111|Transparansi Tinta
+112|Airbrush
+113|Gradasi semprotan kabut yang dreamy
+114|Partikel halus untuk langit senja, rona pipi lembut, dan pendar cahaya.
+115|Semprot Kabut
+116|Radius Semprot
+117|Kepadatan / Tekanan
+118|Pena Halus
+119|Tinta tegas & arsiran
+120|Garis pena pigmen yang tajam untuk detail, arsiran silang, dan tanda tangan.
+121|Tinta Tajam
+122|Ukuran Mata Pena
+123|Kepekatan Tinta
+124|Blender (Stump)
+125|Studio
+126|Usap tepi warna agar menyatu
+127|Seperti kuas air atau stump, menyatukan tepi warna dengan lembut.
+128|Campur Lembut
+129|Radius Usap
+130|Kekuatan Campur
+131|Isi Area
+132|Isi bagian dalam garis sekali ketuk
+133|Mengisi area dengan warna bening tanpa melewati garis tepi.
+134|Isi Pintar
+135|Toleransi
+136|Opasitas
+137|Penghapus
+138|Hapus warna, sketsa tetap
+139|Menghapus cat saja dan menjaga garis sketsa hitam tetap aman.
+140|Pulihkan
+141|Ukuran Penghapus
+142|Kekuatan Penghapus
+143|Palet Rekomendasi
+144|Pedesaan Cat Air
+145|Teratai Monet
+146|Malam Van Gogh
+147|Botani yang Menenangkan
+148|{0}-mewarnai.png
+149|Penyimpanan penuh. Hapus karya lama dari buku sketsamu.
+150|Urungkan
+151|Ulangi
+152|Putar ulang proses mewarnaiku sebagai speed painting
+153|Putar
+154|Unduh Karya
+155|Memutar timelapse...
+156|Perlindungan garis aktif
+157|Perkecil
+158|Atur ulang zoom
+159|Perbesar
+160|Tersimpan di koleksimu!
+161|Pilih warna sendiri
+162|Alat
+163| alat
+164|Semua
+165|Palet Lain per Tema
+166|Sebelumnya
+167|Berikutnya
+168|Lihat
+169|Warnai
+170|{0}-karya.jpg
+171|Buku Sketsaku & Karya Selesai
+172|Kumpulkan karya mewarnai yang kamu selesaikan dengan sepenuh hati dan simpan dalam kualitas tinggi.
+173|Belum ada karya yang disimpan
+174|Pilih gambar, warnai di Studio Mewarnai, lalu ketuk [Simpan ke Koleksi] untuk mengisi galerimu sendiri.
+175|Unduh
+176|Hapus dari koleksi
+177|01. Sketsa Pena Fotoku
+178|02. Dasar Cat Air dari Warna Asli Foto
+179|{0} (Sketsa Fotoku)
+180|Menengah (mewarnai bebas)
+181|Fotomu sudah jadi sketsa pena untuk diwarnai. Isi dengan warnamu sendiri.
+182|Fotomu diubah jadi gambar hanya di ponselmu
+183|Ubah Fotoku Jadi Gambar Mewarnai
+184|Pilih foto perjalanan, rumah, bunga, atau hewan peliharaan. Kami ubah jadi gambar mewarnai sesuai nomor.
+185|Ganti foto
+186|Seret foto ke sini atau klik untuk memilih
+187|Mendukung foto JPG, PNG, dan WebP
+188|Tingkat Kesulitan
+189|Mudah · Kotak besar
+190|Sedang
+191|Detail · Kotak kecil
+192|Kepekaan Garis
+193|Kontras
+194|Buat dasar cat air dari warna asli foto
+195|Batal
+196|Mengubah...
+197|Tonton proses sketsa dengan santai
+198|Warnai sekarang
+199|01. Menentukan Titik Hilang
+200|Tentukan dulu satu titik di ujung gang. Jika semua garis tembok dan atap menuju titik itu, kedalaman pun muncul.
+201|02. Tembok dan Lengkung Atap
+202|Gambar atap hanok di balik tembok. Angkat sedikit ujung atapnya agar muncul lengkung anggun khas hanok.
+203|03. Genteng dan Tembok Batu
+204|Tak perlu menggambar tiap genteng—ulangi garis tegak pendek berjarak sama. Di bawah tembok, susun batu berselang-seling.
+205|04. Warna Pertama Langit dan Namsan
+206|Cat air dimulai dari area paling luas dan terang: langit. Pakai banyak air agar tipis, sedikit lebih pekat di atas.
+207|05. Dinding Putih dan Tembok Batu
+208|Biarkan putih kertas untuk dinding hanok, beri sedikit gading hangat. Tembok batu di bawah dengan abu-abu cokelat hangat.
+209|06. Atap Genteng Warna Tinta
+210|Campur sedikit biru ke abu-abu untuk warna tinta yang jernih. Setelah kering, tumpuk sekali lagi agar lebih dalam.
+211|07. Bayangan untuk Kedalaman
+212|Bagian bawah atap paling gelap. Beri bayangan di tembok yang membelakangi cahaya (kanan), gang pun jadi tiga dimensi.
+213|08. Pohon Kesemek dan Sentuhan Akhir
+214|Satu warna aksen di akhir! Kesemek oranye menghidupkan gang yang kelabu. Warna paling gelap selalu terakhir.
+215|Gang Hanok Bukchon
+216|Pemandangan Cat Air
+217|Bangun kedalaman dengan titik hilang, lalu selesaikan gang hanok dengan lengkung atap dan genteng warna tinta.
+218|01. Cakrawala dan Siluet Seongsan
+219|Tarik garis cakrawala dulu untuk membagi bidang. Seongsan Ilchulbong punya bibir kawah bergerigi seperti mahkota.
+220|02. Tembok Batu dan Ladang Canola
+221|Gambar tembok depan dari batu bulat berbagai ukuran. Batu di belakang dibuat lebih kecil agar terasa dalam.
+222|03. Gradasi Langit
+223|Teknik basah-di-basah: basahi kertas dulu, lalu teteskan biru agar menyebar lembut tanpa batas. Dekat cakrawala, persik tipis.
+224|04. Lapisan Laut Jeju
+225|Laut jauh biru tua, makin dekat makin hijau giok terang. Perubahan warna ini menciptakan jernihnya laut Jeju.
+226|05. Hijau dan Batu Seongsan
+227|Gerakkan kuas dari atas ke bawah mengikuti punggung bukit untuk memunculkan tekstur batu yang berkerut.
+228|06. Ladang Canola Kuning
+229|Sapukan kuning lebar-lebar, lalu tutul hijau muda sebelum kering. Warnanya menyatu jadi ladang bunga alami.
+230|07. Tembok Basal Berpori
+231|Tembok batu Jeju terbuat dari basal berlubang. Cat abu-abu tua, lalu beri titik lebih gelap untuk lubangnya.
+232|08. Ombak Putih dan Sentuhan Akhir
+233|Untuk ombak, biarkan kertas tetap putih atau tarik garis putih tipis di akhir. Beri juga setitik cahaya di batu!
+234|Seongsan Ilchulbong & Bunga Canola Jeju
+235|Langit basah-di-basah, laut yang makin dalam lapis demi lapis, bunga canola kuning, dan tembok basal.
+236|01. Komposisi dengan Arang
+237|Letakkan cakrawala sedikit di bawah tengah dan matahari di kanan atas. Perahu besar di depan, makin kecil ke belakang.
+238|02. Langit Fajar Berkabut
+239|Monet melukis "kesan cahaya", bukan bentuk benda. Tutup dulu bagian atas dengan kabut abu-abu kebiruan.
+240|03. Oranye Meresap ke Langit
+241|Taruh oranye dan merah muda di langit seolah cahaya fajar meresap. Jangan dicampur, letakkan berdampingan.
+242|04. Sapuan Pendek di Air
+243|Tumpuk sapuan pendek mendatar untuk air. Biarkan mata yang mencampur warna di kanvas, bukan palet—itulah impresionisme.
+244|05. Tiang Kapal yang Samar
+245|Buat garis perahu dan cerobong di kejauhan samar. Makin jauh, makin mirip warna langit—ini "perspektif atmosfer".
+246|06. Matahari Kecil tapi Kuat
+247|Mataharinya kecil tapi paling kuat! Abu-abu dingin di sekitarnya membuat oranye bersinar. Ini disebut "kontras komplementer".
+248|07. Cahaya Matahari di Air
+249|Tarik sapuan oranye terputus-putus tepat di bawah matahari. Garis pendek itu jadi riak air yang berkilau.
+250|08. Perahu-Perahu Kecil
+251|Perahu paling gelap ditambahkan terakhir. Kalau warna gelap dulu, warna di sekitarnya jadi keruh.
+252|Melukis "Impression, Sunrise" karya Monet
+253|Lukisan Minyak Klasik
+254|Lukisan yang melahirkan nama impresionisme. Lukis cahaya fajar di pelabuhan dengan sapuan pendek dan kontras komplementer.
+255|01. Garis Tepi Tebal dengan Kuas
+256|Pop art bertumpu pada garis hitam tebal dan tegas seperti komik. Gambar rambut → wajah → mata, hidung, mulut.
+257|02. Latar Warna Primer
+258|Pop art memakai warna primer rata tanpa dicampur. Isi bidang dengan blok warna dan pola, bukan gradasi.
+259|03. Rambut yang Besar
+260|Warnai rambut sebagai satu bentuk besar, lalu tunjukkan alurnya dengan beberapa lengkung hitam.
+261|04. Kulit dan Titik Ben-Day
+262|Ikon pop art: "titik Ben-Day"! Titik-titik rata seperti raster cetak membentuk warna kulit. Lichtenstein menyukai teknik ini.
+263|05. Mata Besar dan Bibir Merah
+264|Mata besar dan tegas, bulu mata dengan beberapa goresan tebal. Bibir diwarnai rata dengan satu merah.
+265|06. Setetes Air Mata
+266|Dalam pop art, emosi dibesar-besarkan. Satu tetes air mata besar menceritakan semuanya.
+267|07. Tebalkan Garis Tepi
+268|Setelah diwarnai, tebalkan lagi garis hitamnya. Hasilnya tegas dan kuat seperti komik cetak.
+269|08. Balon Kata
+270|Terakhir, balon kata! Satu kalimat pendek memberi cerita pada gambar.
+271|Gadis Komik yang Menangis
+272|Pop Art & Modern
+273|Garis tebal, warna primer, titik Ben-Day, dan balon kata—teknik pop art dalam satu gambar.
+274|Langit Musim Panas di Balik Kabel Listrik
+275|Sore Berawan Kapas
+276|Di Bawah Bunga Sakura
+277|Angin Musim Semi dan Kelopak
+278|Sore di Dekat Jendela
+279|Di Depan Jendela Kelas
+280|Angin di Atap
+281|Atap Sepulang Sekolah
+282|Malam Hujan Bintang
+283|Di Bawah Sinar Bulan
+284|Peron Stasiun Desa
+285|Menunggu Kereta
+286|01. Wajah dan Leher
+287|02. Mata dan Ekspresi
+288|03. Rambut
+289|04. Baju
+290|05. Aksesori
+291|06. Latar
+292|07. Bingkai
+293|Anime
+294|Gambar garis bergaya anime. Setiap kali muncul tokoh dan latar baru.
+295|Stasiun desa
+296|Halte kereta kecil
+297|Perhentian di tepi rel
+298|Pelabuhan kecil
+299|Dermaga perahu nelayan
+300|Kota pelabuhan
+301|Desa bukit tepi laut
+302|Jalan menanjak menghadap laut
+303|Punggung gunung
+304|Jalan gunung berawan
+305|Jalan melintasi gunung jauh
+306|Gang kedai
+307|Gang berlentera
+308|Jalan pertokoan lama
+309|Pohon besar di padang
+310|Pohon tunggal di bukit
+311|Bukit berumput
+312|Jalan setapak hutan
+313|Jalan di antara pepohonan
+314|Hutan lebat
+315|Bukit bermercusuar
+316|Mercusuar tepi laut
+317|Mercusuar di tebing
+318|Perahu di tepi sungai
+319|Tepi sungai yang tenang
+320|Sungai dengan jembatan
+321|Kelas kosong
+322|Kelas sepulang sekolah
+323|Kursi dekat jendela
+324|Halaman rumah tua
+325|Rumah tua dengan pohon kesemek
+326|Halaman dengan guci
+327|Gang bertangga
+328|Tangga di lereng bukit
+329|Tangga kucing
+330|di hari cerah
+331|di bawah sinar mentari
+332|di sore musim panas
+333|di bawah awan kapas
+334|saat matahari terbenam
+335|saat senja
+336|di tengah hujan
+337|dengan suara hujan
+338|di bawah sinar bulan
+339|di malam berbintang
+340|saat salju turun
+341|saat salju pertama
+342|di hari berangin
+343|diembus angin sepoi
+344|seorang anak
+345|anak laki-laki bersepeda
+346|seorang nenek
+347|seekor kucing
+348|seekor anak anjing
+349|dua orang berjalan berdampingan
+350|dua sahabat
+351|anak dan kucing
+352|seorang gadis
+353|01. Tempat dan Bangunan
+354|02. Pemandangan Jauh
+355|03. Pohon dan Rumput
+356|04. Orang dan Hewan
+357|05. Detail Kecil
+358|06. Langit dan Cuaca
+359|Ada juga {0} di dalamnya.
+360|Pemandangan {0}.{1} Tempat, cuaca, dan tokoh dipadukan baru setiap kali.
+361|Teratai
+362|Sinar Mentari
+363|Riak
+364|Kepingan Salju
+365|Cahaya Bintang
+366|Kelopak
+367|Angin
+368|Sinar Bulan
+369|01. Lingkaran Tengah dan Cincin Panduan
+370|0{0}. Pola Cincin ke-{1}
+371|0{0}. Kelopak Luar
+372|Mandala {0}
+373|Mandala
+374|Mandala dengan pola yang berulang melingkar. Warnai dengan tenang dari tengah ke luar.
+375|Jogakbo (perca)
+376|Jogakbo adalah kain perca khas Korea dari sisa kain. Warnai tiap potongan dengan warna berbeda.
+377|Pola Chilbo
+378|Chilbo adalah lingkaran yang saling bertumpuk tanpa putus, melambangkan keberuntungan yang tak berakhir.
+379|Pintu Kisi Bunga
+380|Kisi bunga yang diukir di pintu kuil dan hanok. Warnai bunga di antara kisi-kisinya.
+381|Dancheong
+382|Dancheong menghiasi atap istana dan kuil. Lebih indah jika diwarnai lima warna tradisional (biru, merah, kuning, putih, hitam).
+383|01. Bagi Jadi Potongan Besar
+384|02. Garis Jahitan dan Potongan Kecil
+385|01. Bingkai Luar
+386|02. Lingkaran yang Bertumpuk
+387|03. Bunga Kecil di Lingkaran
+388|01. Kusen dan Kisi
+389|02. Bunga di Tiap Persilangan
+390|03. Benang Sari di Celah
+391|01. Bagi Jadi Pita
+392|Motif Teratai
+393|Pola Mutiara
+394|Pola Gigi Gergaji
+395|Pita Belah Ketupat
+396|Pola Korea
+397|01. Perspektif Ruang dan Dinding
+398|02. Perabot dan Hiasan
+399|03. Bingkai
+400|Ruang Tamu Bermandi Cahaya
+401|Sudut Sofa yang Nyaman
+402|Ruang Tamu di Sore Hari
+403|Kursi Baca
+404|Kursi Santai di Dekat Jendela
+405|Sudut Ruang Kerja yang Tenang
+406|Campur
+407|Interior
+408|Alam
+409|Sketsa · {0}
+410|Sudut ruangan yang nyaman digambar dengan pensil. Perhatikan garis perspektif yang bertemu di satu titik.
+411|{0} (Sketsa)
+412|Hanya sketsa pensil, sebelum diberi warna.
+413|Botani & Alam
+414|Sketsa
+415|Sore Cerah
+416|Pagi Mendung
+417|Awal Musim Panas
+418|01. Sketsa Pensil (Rumah dan Pohon)
+419|02. Warna Bening Pertama di Langit dan Tanah
+420|03. Mewarnai Rumah dan Pohon
+421|04. Bayangan untuk Kedalaman
+422|05. Awan dan Kelopak sebagai Penutup
+423|Pondok di Hutan · {0}
+424|Pemandangan desa kecil yang hidup saat cat air menyebar di atas sketsa pensil.
+425|01. Jajarkan Bangunan dengan Pensil
+426|02. Warna Pertama Langit dan Jalan
+427|03. Warna Dinding Berbeda Tiap Bangunan
+428|04. Jendela Gelap dan Bayangan
+429|05. Lampu Hangat dan Pot di Jendela
+430|Gang Pertokoan · {0}
+431|Gang bergaya Eropa dengan kanopi dan lampu jalan di antara deretan bangunan.
+432|01. Bukit, Rumah, dan Perahu
+433|02. Gradasi Langit dan Laut
+434|03. Bukit Hijau dan Atap Warna-warni
+435|04. Pantulan di Air
+436|05. Riak yang Berkilau
+437|Kota Pelabuhan di Bukit · {0}
+438|Rumah-rumah berkumpul di lereng bukit dan perahu kecil mengapung di laut.
+439|01. Jembatan dan Tepi Sungai
+440|02. Warna Pertama Langit dan Sungai
+441|03. Jembatan Batu dan Pohon
+442|04. Bayangan di Bawah Lengkung dan Pantulan
+443|05. Kilau di Permukaan Air
+444|Jembatan Batu di Atas Sungai · {0}
+445|Jembatan batu tua yang lengkungnya terpantul di sungai.
+446|merah muda
+447|kuning
+448|ungu
+449|jingga kemerahan
+450|putih
+451|biru langit
+452|Aster
+453|Tulip
+454|Mawar
+455|Poppy
+456|01. Bunga dan Urat Daun dengan Pena Halus
+457|02. Rembesan Air Lembut di Latar
+458|03. Warna Pertama pada Kelopak dan Daun
+459|04. Tumpuk Warna untuk Dimensi
+460|05. Benang Sari dan Embun
+461|{1} {0}
+462|Ilustrasi botani dengan lapisan cat bening di atas garis pena halus.
+463|01. Vas dan Buket
+464|02. Dasar Bening Dinding dan Meja
+465|03. Mewarnai Bunga, Daun, dan Vas
+466|04. Bayangan dan Kelopak Bertumpuk
+467|05. Kilau Kaca dan Benang Sari
+468|Vas di Dekat Jendela
+469|Buket aneka bunga dalam cat air yang bening.
+470|01. Ranting Bulat dan Daun
+471|02. Latar Lembut yang Merembes
+472|03. Dua Hijau untuk Daun
+473|04. Bayangan Buah Beri dan Daun
+474|05. Cahaya pada Buah Beri
+475|Karangan Daun Hijau
+476|Karangan bunga dari daun yang dianyam dan buah beri kecil.
+477|senja jingga
+478|petang merah muda
+479|senja keemasan
+480|01. Cakrawala dan Matahari dengan Arang
+481|02. Langit dalam Pita Tebal
+482|03. Matahari Terbenam dan Pendarnya
+483|04. Sapuan Ombak di Laut
+484|05. Bayangan Perahu dan Air Berkilau
+485|Laut · {0}
+486|Lukisan minyak langit senja dan laut bergelombang dengan sapuan tebal berlapis.
+487|Ladang Gandum Berangin
+488|Ladang Lavender
+489|Ladang Jelai Hijau
+490|01. Bukit dan Pohon dengan Arang
+491|02. Langit Berpusar
+492|03. Hijau Bukit di Kejauhan
+493|04. Sapuan Ladang yang Bergoyang
+494|05. Pohon Cemara dan Bunga Kecil
+495|Ladang yang bergoyang diterpa angin di bawah langit berpusar, dengan sapuan kuas pendek.
+496|01. Bukit, Desa, dan Bintang dengan Arang
+497|02. Sapuan Berpusar di Langit Malam
+498|03. Bulan dan Bintang Kuning Bersinar
+499|04. Desa dan Bukit yang Terlelap
+500|05. Jendela Menyala dan Pohon Cemara
+501|Malam Bintang Berpusar
+502|Terinspirasi Van Gogh: langit malam bercahaya dengan sapuan kuas berpusar.
+503|fajar
+504|siang
+505|musim gugur
+506|01. Gunung dan Tepi Danau dengan Arang
+507|02. Sapuan Langit Cerah
+508|03. Gunung Berlapis
+509|04. Bayangan Gunung di Danau
+510|05. Pinus Tepi Danau dan Kilau Air
+511|Danau Tenang · {0}
+512|Lukisan minyak pemandangan danau tenang yang memantulkan gunung.
+513|01. Garis Hitam Tebal
+514|02. Pola Sinar Warna Cerah
+515|03. Titik Raster
+516|04. Balon Ledakan
+517|05. Huruf Besar BAM!
+518|Pop Art {0}
+519|Pop art bergaya komik dengan balon ledakan di atas pola sinar.
+520|01. Panel dan Garis Tebal
+521|02. Warna Primer Berbeda Tiap Panel
+522|03. Pola Raster
+523|04. Mewarnai Ikon dan Garisnya
+524|05. Satu Kata di Balon
+525|Stiker Pop Art {0} Panel
+526|Panel komik berisi ikon pop seperti hati, bibir, dan petir.
+527|01. Garis Tebal
+528|02. Latar Warna Primer
+529|03. Titik Raster Besar
+530|04. Ikon Utama
+531|05. Kalimat di Balon
+532|{0} — Objek Pop
+533|Poster pop art dengan satu ikon besar di atas latar titik raster besar.
+534|Pemula
+535|Menengah
+536|Mahir
+537|Buat gambar baru
+538|Gambar Mandala
+539|Gambar Pola Korea
+540|Warnai dengan tenang pola yang berulang melingkar
+541|Jogakbo · Chilbo · Kisi Bunga · Dancheong
+542|Botani
+543|Pop Art
+544|Level Acak
+545|Bersantai
+546|Belajar dengan Melihat
+547|Matikan mode tidur · {0}
+548|Mode Tidur
+549|Saksikan satu lukisan terbentuk perlahan, dengan teknik pelukis dijelaskan di tiap langkah. Satu pelajaran sekitar 3–4 menit.
+550|Daftar Pelajaran
+551|Pilih pelajaran yang ingin ditonton
+552|{0} · sekitar {1} mnt
+553|Buat gambar dari fotoku
+554|Lihat karya lain
+555|Karya yang Sudah Dilihat
+556|Tonton lagi atau warnai yang kamu suka
+557|Sketsa Fotoku
+558|Gambar mana yang ingin kamu warnai?
+559|Karya yang Dilihat
+560|Tutup pemberitahuan
+561|Mode tidur ·
+562|tersisa
+563|Matikan mode tidur
+564|Layar meredup dan gambar muncul perlahan diiringi suara pensil yang lembut. Saat waktunya habis, suara perlahan mengecil lalu berhenti.

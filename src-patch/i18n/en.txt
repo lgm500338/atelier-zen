@@ -1,0 +1,565 @@
+0|Atelier Zen – Mindful Drawing & Relaxing Coloring
+1|Mindful Drawing & Coloring
+2|© 2026 IdeaFusionLab. All rights reserved.
+3|{1} {0}
+4|My Photo · {0}/{1}
+5|All done
+6|If you like it, keep it in your collection
+7|{0} / {1} cells
+8|This cell is color {0}
+9|Beginner (Easy Relaxing)
+10|Advanced (Detail Master)
+11|Intermediate (Immersive)
+12|My Photo Sketchbook
+13|Personal Album
+14|Your photo is now a color-by-number page. Follow the numbers or color freely.
+15|01. Photo Outline Sketch
+16|02. Clear Watercolor in Photo Colors
+17|Couldn't prepare the numbered page. Please try free coloring.
+18|Undo
+19|Find Remaining
+20|Save to Collection
+21|Preparing your numbered page…
+22|Color Again
+23|Tap once more to clear
+24|Pick a number and tap the matching cells · Pinch to zoom
+25|You've finished this color
+26|Storage is full. Please tidy up your sketchbook.
+27|Saved to your collection
+28|Color by Number
+29|Free Coloring
+30|Watch a short ad to color {0} more new pages. Free pages refill tomorrow.
+31|Watch an ad for {0} more pages
+32|🌙 Enjoy zoning out ad-free for the rest of today
+33|Opening ad…
+34|🌙 Watch one ad and zone out ad-free all day
+35|🌙 Ad is loading · Please tap again shortly
+36|Close
+37|You've colored all of today's free pages
+38|Ad is loading · Please tap again shortly
+39|Back to Zone Out
+40|Bach · Prelude in C Major
+41|Satie · Gymnopédie No. 1
+42|Beethoven · Für Elise
+43|Pachelbel · Canon
+44|Chopin · Prelude Op. 28 No. 4
+45|Watch
+46|Zen Gallery
+47|Coloring
+48|Coloring Studio
+49|Sketchbook
+50|My Sketchbook
+51|Toggle meditation music
+52|Toggle sound
+53|Make a page from my photo
+54|Photo
+55|Create a new page
+56|New Page
+57|Turn off classical music
+58|Turn on classical music
+59|Turn on sound
+60|Mute pencil ASMR
+61|About
+62| min
+63|Done
+64|Drawing
+65|Previous artwork
+66|Next artwork
+67|Pause
+68|Watch again
+69|Resume
+70|Watch from the start
+71|Autoplay next lesson
+72|Continuous zone-out (auto-advance)
+73|Color this page
+74|Watercolor
+75|Painting
+76|Clear, dewy transparent blooms
+77|Each layer builds deep, transparent shading (glazing).
+78|Clear Bloom
+79|Brush Size
+80|Paint Strength / Water
+81|Oil Paint
+82|Thick 3D impasto texture
+83|Glossy paint highlights bring out the rich texture unique to oil painting.
+84|Textured Impasto
+85|Oil Brush Size
+86|Paint Thickness
+87|Acrylic
+88|Vivid color & brush texture
+89|Dries fast to cover the base cleanly, leaving fine synthetic brush marks.
+90|Brush Texture
+91|Flat Brush Size
+92|Coverage
+93|Colored Pencil
+94|Drawing
+95|Crisp texture with visible paper grain
+96|Waxy pencil strokes glide over the paper's tooth for soft, lyrical gradients.
+97|Paper Grain ASMR
+98|Pencil Tip Size
+99|Pressure
+100|Oil Pastel
+101|Creamy, soft smudges
+102|Thick, cushy crayon-like strokes for a warm, cozy feel.
+103|Creamy Powder
+104|Pastel Size
+105|Powder Density
+106|Alcohol Marker
+107|Semi-transparent chisel tip for sketching
+108|A wide 45° nib, like a design marker, fills areas cleanly with no fuss.
+109|Illustration Nib
+110|Nib Width
+111|Ink Opacity
+112|Airbrush
+113|Dreamy misty spray gradients
+114|Fine, soft particles for sunset skies, gentle blush and glowing halos.
+115|Mist Spray
+116|Spray Radius
+117|Spray Density / Pressure
+118|Fine Pen
+119|Crisp ink pen & hatching
+120|Sharp pigment liner strokes add fine detail, cross-hatching and a signature.
+121|Sharp Ink
+122|Nib Size
+123|Ink Darkness
+124|Blender (Stump)
+125|Studio
+126|Gently smudge edges together
+127|Like a water brush or blending stump, it softly joins the edges of colors.
+128|Soft Blending
+129|Smudge Radius
+130|Blend Strength
+131|Area Fill
+132|Fill inside the lines with one tap
+133|Quickly fill any area in a clean tone without crossing the outlines.
+134|Smart Fill
+135|Fill Tolerance
+136|Fill Opacity
+137|Eraser
+138|Erases color, keeps the sketch
+139|Cleanly removes paint while keeping the black sketch lines safe.
+140|Restore
+141|Eraser Size
+142|Eraser Strength
+143|Suggested Palette
+144|Watercolor Countryside
+145|Monet's Water Lilies
+146|Van Gogh's Night
+147|Botanical Calm
+148|{0}-coloring.png
+149|Storage is full. Please remove some older works from your sketchbook.
+150|Undo
+151|Redo
+152|Replay my coloring as a speed painting
+153|Play
+154|Download Artwork
+155|Playing timelapse...
+156|Outline protection on
+157|Zoom out
+158|Reset zoom
+159|Zoom in
+160|Saved to your collection!
+161|Pick a custom color
+162|Tools
+163| tools
+164|All
+165|More Palettes by Theme
+166|Previous
+167|Next
+168|Watch
+169|Color it
+170|{0}-artwork.jpg
+171|My Sketchbook & Finished Works
+172|Gather the coloring pieces you've lovingly finished and keep them in high quality.
+173|No finished works saved yet
+174|Pick a page, color it in the Coloring Studio, then tap [Save to Collection] to fill your own gallery.
+175|Download
+176|Delete from collection
+177|01. Pen Sketch of My Photo
+178|02. Clear Watercolor Undertone from the Photo
+179|{0} (My Photo Sketch)
+180|Intermediate (Free Coloring)
+181|Your photo is now a pen-sketch coloring page. Fill it with your own colors.
+182|Your photo is turned into art only on your phone
+183|Turn My Photo into a Sketch & Coloring Page
+184|Choose a photo of travels, your home, flowers or pets. We'll turn it into a color-by-number page.
+185|Choose another photo
+186|Drag a photo here or click to choose
+187|Supports JPG, PNG and WebP
+188|Coloring Difficulty
+189|Easy · Large cells
+190|Normal
+191|Detailed · Small cells
+192|Outline Sensitivity
+193|Contrast
+194|Create a clear watercolor undertone from the photo's own colors
+195|Cancel
+196|Converting...
+197|Zone out to the sketch
+198|Color it now
+199|01. Find the Vanishing Point
+200|First set one point at the end of the alley. When the wall and roof lines all meet there, you get depth.
+201|02. Walls and Curved Eaves
+202|Draw hanok roofs behind the wall. Lift the tips of the eaves slightly for that elegant hanok curve.
+203|03. Roof Tiles and Stone Wall
+204|No need to draw every tile—repeat short vertical lines at even spacing. Stack stones in a staggered pattern below the wall.
+205|04. First Wash on the Sky and Namsan
+206|In watercolor, start with the widest, brightest area: the sky. Add plenty of water for a light wash, a little darker at the top.
+207|05. White Walls and Stone Wall
+208|Keep the paper's white for the hanok walls with just a hint of warm ivory. Paint the stone wall below a warm gray-brown.
+209|06. Ink-Toned Tile Roofs
+210|Mix a little blue into gray for a clear ink tone on the tiles. Once dry, glaze again for depth.
+211|07. Shadows for Depth
+212|It's darkest under the eaves. Add shadows on the wall opposite the light (right side) and the alley comes alive.
+213|08. Persimmon Tree and Finish
+214|One accent color at the end! Orange persimmons bring life to the gray alley. Always add the darkest color last.
+215|Bukchon Hanok Alley
+216|Watercolor Scenery
+217|Build depth with a vanishing point and finish the hanok alley with curved eaves and ink-toned tiles.
+218|01. Horizon and Seongsan Silhouette
+219|First draw the horizon to divide the page. Seongsan Ilchulbong has a jagged, crown-like crater rim.
+220|02. Stone Wall and Canola Field Outline
+221|Draw the front stone wall with round stones of different sizes. Smaller stones farther back create depth.
+222|03. Sky Gradient
+223|Wet-on-wet: wet the paper first, then drop in blue so it spreads softly with no edges. Keep it a light peach near the horizon.
+224|04. Layers of the Jeju Sea
+225|Deep navy for the far sea, brighter jade as it comes closer. This shift creates the clarity of Jeju's water.
+226|05. Green Slopes and Rock
+227|Move the brush downward along the ridges to bring out the wrinkled rock texture of Seongsan.
+228|06. Yellow Canola Field
+229|Lay down yellow broadly, then dab in light green before it dries. The colors blend into a natural flower field.
+230|07. Porous Basalt Wall
+231|Jeju's stone walls are basalt full of holes. Paint dark gray, then dot the holes with an even darker tone.
+232|08. White Waves and Finish
+233|Leave the paper white for waves, or add light white strokes at the end. A touch of sunlight on the rocks too!
+234|Jeju Seongsan Ilchulbong & Canola Flowers
+235|A wet-on-wet sky, a sea that deepens layer by layer, yellow canola flowers and basalt walls.
+236|01. Charcoal Composition
+237|Place the horizon a bit below the middle and the sun at the upper right. Boats are large in front and smaller farther back.
+238|02. Misty Dawn Sky
+239|Monet painted the "impression of light" rather than the shape of things. First cover the top with a bluish-gray mist.
+240|03. Orange Seeping into the Sky
+241|Dab orange and pink across the sky so dawn light seems to seep in. Place them side by side instead of mixing.
+242|04. Short Strokes for Ripples
+243|Stack short horizontal strokes for the water. Let the eye mix the colors on the canvas, not the palette—that's Impressionism.
+244|05. Hazy Masts in the Harbor
+245|Blur the outlines of distant boats and chimneys. The farther away, the closer to the sky color—"atmospheric perspective."
+246|06. A Small but Bold Sun
+247|The sun is small but the most intense! Cool gray around it makes the orange glow. This is "complementary contrast."
+248|07. Sunlight on the Water
+249|Drop broken orange strokes right below the sun. Short, broken lines become shimmering ripples.
+250|08. Little Rowboats
+251|Add the darkest rowboats last. Painting dark colors first muddies the colors around them.
+252|Paint Monet's "Impression, Sunrise"
+253|Classic Oil
+254|The painting that gave Impressionism its name. Capture dawn light in the harbor with short strokes and complementary contrast.
+255|01. Bold Brush-Pen Outlines
+256|Pop art is built on bold, crisp black outlines like a comic book. Draw hair → face → eyes, nose and mouth.
+257|02. Primary-Color Background
+258|Pop art uses flat, unmixed primary colors. Fill the page with color blocks and patterns instead of gradients.
+259|03. Big Mass of Hair
+260|Paint the hair as one big shape, then show its flow with a few black curves.
+261|04. Skin and Ben-Day Dots
+262|The pop art icon: "Ben-Day dots"! Even dots like print halftones make the skin tone. Lichtenstein loved this technique.
+263|05. Big Eyes and Red Lips
+264|Make the eyes big and clear, the lashes a few bold strokes. Paint the lips flat in a single red.
+265|06. One Teardrop
+266|Exaggeration is the heart of emotion in pop art. One big teardrop tells the whole story.
+267|07. Redraw the Outlines
+268|After coloring, trace the black outlines once more. It becomes crisp and punchy, like comic book printing.
+269|08. Speech Bubble
+270|Finally, a speech bubble! One short line gives the picture a story.
+271|Crying Comic Girl
+272|Pop Art & Modern
+273|Bold outlines, primary colors, Ben-Day dots and a speech bubble—pop art techniques in one page.
+274|Summer Sky Beyond the Power Lines
+275|Afternoon of Fluffy Clouds
+276|Under the Cherry Blossoms
+277|Spring Breeze and Petals
+278|Afternoon by the Window
+279|By the Classroom Window
+280|Rooftop Breeze
+281|Rooftop After School
+282|Night of Falling Stars
+283|Under the Moonlight
+284|Country Station Platform
+285|Waiting for the Train
+286|01. Face and Neckline
+287|02. Eyes and Expression
+288|03. Hair
+289|04. Clothes
+290|05. Props
+291|06. Background
+292|07. Border
+293|Anime
+294|Anime-style line art. A new character and background are drawn every time.
+295|Country station
+296|Little whistle-stop station
+297|Station by the railway
+298|Small harbor
+299|Pier where fishing boats rest
+300|Harbor town
+301|Seaside hill town
+302|Hillside road with a sea view
+303|Mountain ridge
+304|Cloudy mountain path
+305|Road over the far mountains
+306|Tavern alley
+307|Lantern-lit alley
+308|Old shopping street
+309|Big tree in the field
+310|Lone tree on a hill
+311|Grassy hill
+312|Forest trail
+313|Path between the trees
+314|Deep forest
+315|Hill with a lighthouse
+316|Seaside lighthouse
+317|Lighthouse on a cliff
+318|Riverside rowboat
+319|Slow riverbank
+320|River with a bridge
+321|Empty classroom
+322|Classroom after school
+323|Seat by the window
+324|Old house yard
+325|Old house with a persimmon tree
+326|Yard with crocks
+327|Stairway alley
+328|Hillside stairs
+329|Cat stairs
+330|on a clear day
+331|in the sunshine
+332|on a summer afternoon
+333|under fluffy clouds
+334|at sunset
+335|at dusk
+336|in the rain
+337|with the sound of rain
+338|in the moonlight
+339|on a starry night
+340|in falling snow
+341|in the first snow
+342|on a windy day
+343|in a passing breeze
+344|a child
+345|a boy on a bike
+346|a grandma
+347|a cat
+348|a puppy
+349|two people walking side by side
+350|two friends
+351|a child and a cat
+352|a girl
+353|01. Place and Buildings
+354|02. Distant Scenery
+355|03. Trees and Grass
+356|04. People and Animals
+357|05. Small Details
+358|06. Sky and Weather
+359|You'll also spot {0}.
+360|{0} — a landscape scene.{1} Place, weather and people are mixed anew every time.
+361|Lotus
+362|Sunshine
+363|Ripple
+364|Snowflake
+365|Starlight
+366|Petal
+367|Wind
+368|Moonlight
+369|01. Center Circle and Guide Rings
+370|0{0}. Ring Pattern {1}
+371|0{0}. Outer Petals
+372|{0} Mandala
+373|Mandala
+374|A mandala of patterns repeating in a circle. Color calmly from the center outward.
+375|Jogakbo Patchwork
+376|Jogakbo is Korean patchwork made from fabric scraps. Fill each piece with a different color.
+377|Chilbo Pattern
+378|Chilbo is a pattern of overlapping circles, meaning endless good fortune.
+379|Flower Lattice Door
+380|Flower lattices carved into temple and hanok doors. Color the flowers between the grid.
+381|Dancheong
+382|Dancheong decorates the eaves of palaces and temples. It looks great in the five traditional colors (blue, red, yellow, white, black).
+383|01. Divide into Large Patches
+384|02. Stitch Lines and Small Patches
+385|01. Outer Frame
+386|02. Overlapping Circles
+387|03. Little Flowers in the Circles
+388|01. Door Frame and Lattice
+389|02. A Flower at Every Crossing
+390|03. Tiny Stamens in the Gaps
+391|01. Divide into Bands
+392|Lotus Motif
+393|Pearl Roundel Pattern
+394|Triangle Sawtooth Pattern
+395|Diamond Band
+396|Korean Patterns
+397|01. Room Perspective and Walls
+398|02. Furniture and Props
+399|03. Border
+400|Sunny Living Room
+401|Cozy Sofa Corner
+402|Afternoon Living Room
+403|Reading Armchair
+404|Resting Chair by the Window
+405|Quiet Corner of the Study
+406|Mixed
+407|Interior
+408|Nature
+409|Sketch · {0}
+410|A cozy corner of a room drawn in pencil. Notice how the perspective lines meet at one point.
+411|{0} (Sketch)
+412|Only the pencil underdrawing, before any color.
+413|Botanical & Nature
+414|Sketch
+415|Clear Afternoon
+416|Cloudy Morning
+417|Early Summer
+418|01. Pencil Underdrawing (House and Tree Outlines)
+419|02. First Clear Wash on Sky and Ground
+420|03. Color the House and Trees
+421|04. Shadows for Depth
+422|05. Clouds and Petals to Finish
+423|Forest Cottage · {0}
+424|A small countryside scene that comes alive as clear watercolor spreads over the pencil sketch.
+425|01. Line Up the Buildings in Pencil
+426|02. First Wash on the Sky and Street
+427|03. A Different Wall Color for Each Building
+428|04. Dark Windows and Building Shadows
+429|05. Warm Lights and Window Planters
+430|Old Shop Street · {0}
+431|A European-style alley with awnings and streetlamps between rows of buildings.
+432|01. Outline the Hill, Houses and Boats
+433|02. Gradient of Sky and Sea
+434|03. Green Hills and Colorful Roofs
+435|04. Reflections on the Water
+436|05. Sparkling Ripples
+437|Hillside Harbor Town · {0}
+438|Houses clustered along a hill and little boats floating on the sea.
+439|01. Outline the Bridge and Riverbank
+440|02. First Wash on Sky and River
+441|03. Stone Bridge and Trees
+442|04. Shade Under the Arch and Reflections
+443|05. Sparkles on the Water
+444|Stone Bridge over the River · {0}
+445|An old stone bridge whose arches reflect in the river.
+446|Pink
+447|Yellow
+448|Purple
+449|Vermilion
+450|White
+451|Sky Blue
+452|Daisy
+453|Tulip
+454|Rose
+455|Poppy
+456|01. Flower and Leaf Veins in Fine Pen
+457|02. Soft Water Bloom in the Background
+458|03. First Color on Petals and Leaves
+459|04. Layer for Dimension
+460|05. Stamens and Dewdrops
+461|A Single {0} {1}
+462|A botanical illustration with clear paint layered over fine pen lines to bring out the petals.
+463|01. Outline the Vase and Bouquet
+464|02. Clear Base for Wall and Table
+465|03. Color the Flowers, Leaves and Vase
+466|04. Shadows and Overlapping Petals
+467|05. Glass Shine and Stamens
+468|Vase by the Window
+469|A bouquet of mixed flowers captured in clear watercolor.
+470|01. Round Branches and Leaves
+471|02. Soft Background Bloom
+472|03. Two Greens for the Leaves
+473|04. Shade on Berries and Leaves
+474|05. Light on the Berries
+475|Green Leaf Wreath
+476|A wreath of woven leaves and little berries.
+477|Orange Sunset
+478|Pink Evening
+479|Golden Dusk
+480|01. Charcoal Horizon and Sun Placement
+481|02. Thick Bands of Sky
+482|03. Setting Sun and Glow
+483|04. Wave Strokes on the Sea
+484|05. Boat Shadows and Sparkling Water
+485|Sea · {0}
+486|An oil painting of a sunset sky and rolling sea in thick, layered strokes.
+487|Windswept Wheat Field
+488|Lavender Field
+489|Green Barley Field
+490|01. Charcoal Hills and Tree Placement
+491|02. Swirling Sky
+492|03. Green Distant Hills
+493|04. Strokes for the Swaying Field
+494|05. Cypress and Little Flowers
+495|A field swaying in the wind under a swirling sky, painted with short brush strokes.
+496|01. Charcoal Hills, Village and Stars
+497|02. Swirling Strokes in the Night Sky
+498|03. Glowing Yellow Moon and Stars
+499|04. Sleeping Village and Hills
+500|05. Lit Windows and Cypress
+501|Night of Swirling Stars
+502|Inspired by Van Gogh, a glowing night sky in swirling brushstrokes.
+503|Dawn
+504|Midday
+505|Autumn
+506|01. Charcoal Mountains and Lakeshore
+507|02. Clear Sky Strokes
+508|03. Layered Mountains
+509|04. Mountain Reflections on the Lake
+510|05. Lakeside Pines and Water Light
+511|Still Lake · {0}
+512|A landscape oil of a calm lake mirroring the mountains, in layered brush strokes.
+513|01. Bold Black Outlines
+514|02. Bright Sunburst Pattern
+515|03. Halftone Dots
+516|04. Explosion Bubble
+517|05. Big BAM! Letters
+518|{0} Pop Art
+519|Comic-book pop art with an explosion bubble bursting over a sunburst.
+520|01. Panels and Bold Outlines
+521|02. A Different Color per Panel
+522|03. Halftone Pattern
+523|04. Color the Icons and Outline
+524|05. A Word in the Bubble
+525|{0}-Panel Pop Art Stickers
+526|Comic-style panels holding pop icons like hearts, lips and lightning.
+527|01. Bold Outlines
+528|02. Primary-Color Background
+529|03. Big Halftone Dots
+530|04. The Star Icon
+531|05. Speech Bubble Line
+532|{0} — Pop Object
+533|A pop art poster with one big icon over a large halftone background.
+534|Beginner
+535|Intermediate
+536|Advanced
+537|Create a new page
+538|Mandala Pages
+539|Korean Pattern Pages
+540|Calmly fill in patterns repeating in a circle
+541|Jogakbo · Chilbo · Flower Lattice · Dancheong
+542|Botanical
+543|Pop Art
+544|Random Level
+545|Zone Out
+546|Learn by Watching
+547|Turn off Sleep Mode · {0}
+548|Sleep Mode
+549|Watch one painting come together slowly, with the artist's technique explained at each step. Each lesson takes about 3–4 minutes.
+550|Lessons
+551|Choose a lesson to watch
+552|{0} · about {1} min
+553|Make a page from my photo
+554|See another artwork
+555|Artworks You've Seen
+556|Watch again or color the ones you liked
+557|My Photo Sketches
+558|Which page would you like to color?
+559|Viewed Artworks
+560|Close notice
+561|Sleep Mode ·
+562|left
+563|Turn off Sleep Mode
+564|The screen dims and a drawing appears slowly with soft pencil sounds. When the timer ends, the sound gently fades out and stops.

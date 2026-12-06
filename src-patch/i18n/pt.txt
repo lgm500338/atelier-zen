@@ -1,0 +1,565 @@
+0|Atelier Zen – Desenho relaxante e colorir antiestresse
+1|Desenhar e colorir com calma
+2|© 2026 IdeaFusionLab. All rights reserved.
+3|{1} {0}
+4|Minha foto · {1}/{0}
+5|Pronto!
+6|Se gostou, guarde na sua coleção
+7|{0} / {1} espaços
+8|Este espaço é da cor {0}
+9|Iniciante (relaxante)
+10|Avançado (mestre dos detalhes)
+11|Intermediário (imersivo)
+12|Caderno das minhas fotos
+13|Álbum pessoal
+14|Sua foto virou um desenho para colorir por números. Siga os números ou pinte livremente.
+15|01. Contorno da sua foto
+16|02. Aquarela clara com as cores da foto
+17|Não foi possível preparar o desenho por números. Use a pintura livre.
+18|Desfazer
+19|Achar espaços
+20|Salvar na coleção
+21|Preparando seu desenho por números…
+22|Pintar de novo
+23|Toque mais uma vez para apagar
+24|Escolha um número e toque nos espaços iguais · Pince para ampliar
+25|Você terminou esta cor
+26|O armazenamento está cheio. Organize seu caderno.
+27|Salvo na sua coleção
+28|Por números
+29|Livre
+30|Assista a um anúncio curto para pintar mais {0} desenhos novos. Amanhã os desenhos grátis são renovados.
+31|Ver anúncio e ganhar {0} desenhos
+32|🌙 Hoje você pode relaxar sem anúncios
+33|Abrindo anúncio…
+34|🌙 Veja um anúncio e relaxe sem anúncios o dia todo
+35|🌙 Carregando anúncio · Toque de novo em instantes
+36|Fechar
+37|Você pintou todos os desenhos grátis de hoje
+38|Carregando anúncio · Toque de novo em instantes
+39|Voltar a relaxar
+40|Bach · Prelúdio em dó maior
+41|Satie · Gymnopédie nº 1
+42|Beethoven · Para Elisa
+43|Pachelbel · Cânone
+44|Chopin · Prelúdio Op. 28 nº 4
+45|Ver
+46|Galeria Zen
+47|Colorir
+48|Estúdio de cores
+49|Caderno
+50|Meu caderno
+51|Ligar/desligar música de meditação
+52|Ligar/desligar som
+53|Criar desenho com minha foto
+54|Foto
+55|Criar novo desenho
+56|Novo
+57|Desligar música clássica
+58|Ligar música clássica
+59|Ligar som
+60|Silenciar ASMR do lápis
+61|Cerca de
+62| min
+63|Pronto
+64|Desenhando
+65|Obra anterior
+66|Próxima obra
+67|Pausar
+68|Ver de novo
+69|Continuar
+70|Ver do início
+71|Tocar a próxima aula
+72|Relaxar sem parar (avanço automático)
+73|Pintar este desenho
+74|Aquarela
+75|Pintura
+76|Transparências claras e úmidas
+77|Cada camada sobrepõe tinta e cria sombras profundas e transparentes (velatura).
+78|Esfumado claro
+79|Espessura do pincel
+80|Intensidade / água
+81|Óleo
+82|Textura empastada 3D
+83|Os brilhos da tinta dão relevo à textura típica da pintura a óleo.
+84|Textura em relevo
+85|Espessura do pincel de óleo
+86|Espessura da tinta
+87|Acrílica
+88|Cor viva e textura de pincel
+89|Seca rápido, cobre o fundo com limpeza e deixa marcas finas de pincel sintético.
+90|Textura de pincel
+91|Espessura do pincel chato
+92|Cobertura
+93|Lápis de cor
+94|Desenho
+95|Textura com grão do papel
+96|Traços de lápis de cera sobre o grão do papel para degradês suaves e poéticos.
+97|ASMR do papel
+98|Espessura da ponta
+99|Pressão
+100|Pastel oleoso
+101|Esfumado cremoso e suave
+102|Traços grossos e macios como giz de cera, para uma sensação acolhedora.
+103|Pó cremoso
+104|Espessura do pastel
+105|Densidade do pó
+106|Marcador à base de álcool
+107|Ponta chanfrada semitransparente
+108|Uma ponta larga a 45°, como um marcador de design, preenche de forma limpa e simples.
+109|Ponta de ilustração
+110|Largura da ponta
+111|Transparência da tinta
+112|Aerógrafo
+113|Degradês de névoa sonhadores
+114|Partículas finas e suaves para céus de pôr do sol, blush e halos de luz.
+115|Névoa
+116|Raio do spray
+117|Densidade / pressão
+118|Caneta fina
+119|Tinta nítida e hachura
+120|Traços finos de caneta pigmentada para detalhes, hachuras cruzadas e sua assinatura.
+121|Tinta precisa
+122|Espessura da pena
+123|Intensidade da tinta
+124|Esfuminho
+125|Estúdio
+126|Mescla as bordas com suavidade
+127|Como um pincel d'água ou esfuminho, une com suavidade as bordas das cores.
+128|Mescla suave
+129|Raio de esfumado
+130|Intensidade da mescla
+131|Preencher área
+132|Preenche dentro das linhas com um toque
+133|Preenche qualquer área com um tom limpo sem sair do contorno.
+134|Preenchimento inteligente
+135|Tolerância
+136|Opacidade
+137|Borracha
+138|Apaga a cor, mantém o desenho
+139|Apaga só a tinta e protege as linhas pretas do esboço.
+140|Restaurar
+141|Tamanho da borracha
+142|Força da borracha
+143|Paleta sugerida
+144|Campo em aquarela
+145|Ninfeias de Monet
+146|Noite de Van Gogh
+147|Calma botânica
+148|{0}-colorir.png
+149|O armazenamento está cheio. Apague obras antigas do seu caderno.
+150|Desfazer
+151|Refazer
+152|Ver minha pintura em speed painting
+153|Reproduzir
+154|Baixar obra
+155|Reproduzindo timelapse...
+156|Proteção de contorno ativada
+157|Diminuir zoom
+158|Redefinir zoom
+159|Aumentar zoom
+160|Salvo na sua coleção!
+161|Escolher uma cor
+162|Ferramentas
+163| ferramentas
+164|Tudo
+165|Mais paletas por tema
+166|Anterior
+167|Próximo
+168|Ver
+169|Pintar
+170|{0}-obra.jpg
+171|Meu caderno e obras prontas
+172|Reúna as obras que você pintou com carinho e guarde em alta qualidade.
+173|Ainda não há obras salvas
+174|Escolha um desenho, pinte no Estúdio de cores e toque em [Salvar na coleção] para montar sua própria galeria.
+175|Baixar
+176|Excluir da coleção
+177|01. Esboço a caneta da minha foto
+178|02. Base de aquarela clara com as cores da foto
+179|{0} (esboço da minha foto)
+180|Intermediário (pintura livre)
+181|Sua foto virou um esboço a caneta para colorir. Preencha com suas cores.
+182|Sua foto vira desenho só no seu celular
+183|Transforme sua foto em desenho para colorir
+184|Escolha uma foto de viagem, da sua casa, de flores ou do seu pet. Vamos transformá-la em um desenho para colorir por números.
+185|Trocar de foto
+186|Arraste uma foto ou clique para escolher
+187|Aceita fotos JPG, PNG e WebP
+188|Dificuldade
+189|Fácil · Espaços grandes
+190|Normal
+191|Detalhado · Espaços pequenos
+192|Sensibilidade do contorno
+193|Contraste
+194|Criar uma base de aquarela com as cores da foto
+195|Cancelar
+196|Convertendo...
+197|Ver o esboço com calma
+198|Colorir agora
+199|01. Ponto de fuga
+200|Primeiro marque um ponto no fim do beco. Se todas as linhas do muro e dos telhados forem até ele, surge a profundidade.
+201|02. Muros e beirais curvos
+202|Desenhe os telhados hanok atrás do muro. Levante um pouco as pontas dos beirais para criar a curva elegante do hanok.
+203|03. Telhas e muro de pedra
+204|Não precisa desenhar cada telha: repita traços verticais curtos com o mesmo espaço. Sob o muro, empilhe pedras alternadas.
+205|04. Primeira camada no céu e no Namsan
+206|Na aquarela, comece pela área maior e mais clara: o céu. Bastante água para um tom suave, um pouco mais escuro no alto.
+207|05. Paredes brancas e muro de pedra
+208|Deixe o branco do papel nas paredes do hanok com um toque de marfim quente. O muro de baixo, em cinza-amarronzado quente.
+209|06. Telhados cor de nanquim
+210|Misture um pouco de azul ao cinza para um tom de nanquim claro. Depois de secar, faça outra camada para dar profundidade.
+211|07. Sombras para dar profundidade
+212|Sob os beirais fica a parte mais escura. Coloque sombras no muro oposto à luz (direita) e o beco ganha volume.
+213|08. Caquizeiro e toque final
+214|Uma cor de destaque no fim! Os caquis laranja dão vida ao beco cinza. A cor mais escura vai sempre por último.
+215|Beco hanok de Bukchon
+216|Paisagem em aquarela
+217|Crie profundidade com o ponto de fuga e finalize o beco hanok com beirais curvos e telhas cor de nanquim.
+218|01. Horizonte e silhueta de Seongsan
+219|Primeiro trace o horizonte para dividir a folha. Seongsan Ilchulbong tem a borda da cratera recortada como uma coroa.
+220|02. Muro de pedra e campo de canola
+221|Desenhe o muro da frente com pedras redondas de tamanhos diferentes. As do fundo, menores, criam profundidade.
+222|03. Degradê do céu
+223|Molhado sobre molhado: molhe o papel e pingue azul para espalhar sem bordas. Perto do horizonte, um pêssego suave.
+224|04. Camadas do mar de Jeju
+225|Mar distante em azul-marinho, mais perto um jade luminoso. Essa mudança cria a transparência do mar de Jeju.
+226|05. Verde e rocha de Seongsan
+227|Mova o pincel de cima para baixo seguindo as cristas para realçar a textura enrugada da rocha.
+228|06. Campo de canola amarela
+229|Pinte o amarelo em áreas grandes e, antes de secar, dê toques de verde-claro. As cores se misturam num campo natural.
+230|07. Muro de basalto poroso
+231|Os muros de Jeju são de basalto cheio de furos. Pinte cinza-escuro e marque os furos com pontinhos ainda mais escuros.
+232|08. Ondas brancas e final
+233|Para as ondas, deixe o papel branco ou trace leves linhas brancas no fim. E um toque de sol nas rochas!
+234|Seongsan Ilchulbong e a canola de Jeju
+235|Um céu molhado sobre molhado, um mar que escurece em camadas, flores de canola e muros de basalto.
+236|01. Composição com carvão
+237|Coloque o horizonte um pouco abaixo do centro e o sol no alto à direita. Barcos grandes na frente e menores ao fundo.
+238|02. Céu de madrugada com névoa
+239|Monet pintava a "impressão da luz", não a forma das coisas. Primeiro cubra a parte de cima com névoa cinza-azulada.
+240|03. Laranja infiltrando o céu
+241|Espalhe laranja e rosa pelo céu para a luz do amanhecer parecer se infiltrar. Não misture: coloque lado a lado.
+242|04. Pinceladas curtas na água
+243|Na água, empilhe pinceladas curtas e horizontais. Deixe o olho misturar as cores na tela, não na paleta: isso é impressionismo.
+244|05. Mastros embaçados no porto
+245|Desfoque o contorno de barcos e chaminés distantes. Quanto mais longe, mais parecidos com o céu: é a "perspectiva atmosférica".
+246|06. Um sol pequeno mas intenso
+247|O sol é pequeno, mas o mais intenso! O cinza frio ao redor faz o laranja brilhar. Isso é "contraste complementar".
+248|07. Luz do sol na água
+249|Faça pinceladas laranja interrompidas logo abaixo do sol. As linhas curtas viram ondinhas cintilantes.
+250|08. Barquinhos
+251|Os barcos mais escuros vêm por último. Se pintar o escuro primeiro, as cores ao redor ficam sujas.
+252|Pinte "Impressão, nascer do sol" de Monet
+253|Óleo clássico
+254|O quadro que deu nome ao impressionismo. Pinte a luz do amanhecer no porto com pinceladas curtas e contraste complementar.
+255|01. Contornos grossos com pincel
+256|A pop art se apoia em contornos pretos grossos e nítidos, como um gibi. Desenhe cabelo → rosto → olhos, nariz e boca.
+257|02. Fundo em cores primárias
+258|A pop art usa cores primárias chapadas, sem mistura. Preencha a folha com blocos de cor e padrões em vez de degradês.
+259|03. Grande volume de cabelo
+260|Pinte o cabelo como uma forma só e mostre o movimento com algumas curvas pretas.
+261|04. Pele e pontos Ben-Day
+262|O símbolo da pop art: os "pontos Ben-Day"! Pontos regulares, como na impressão, formam o tom da pele. Lichtenstein adorava essa técnica.
+263|05. Olhos grandes e lábios vermelhos
+264|Olhos grandes e nítidos, cílios com poucos traços grossos. Lábios chapados num só vermelho.
+265|06. Uma lágrima
+266|Na pop art, o exagero é o coração da emoção. Uma grande lágrima conta toda a história.
+267|07. Repassar contornos
+268|Depois de colorir, repasse os contornos pretos. Fica nítido e forte, como um gibi impresso.
+269|08. Balão de fala
+270|Por fim, um balão de fala! Uma frase curta dá uma história ao desenho.
+271|Garota de gibi chorando
+272|Pop art e moderno
+273|Contornos grossos, cores primárias, pontos Ben-Day e balão de fala: as técnicas da pop art num só desenho.
+274|Céu de verão além dos fios
+275|Tarde de nuvens fofas
+276|Sob as cerejeiras em flor
+277|Brisa de primavera e pétalas
+278|Tarde junto à janela
+279|Junto à janela da sala de aula
+280|Brisa no terraço
+281|Terraço depois da aula
+282|Noite de estrelas cadentes
+283|Sob o luar
+284|Plataforma de estação rural
+285|Esperando o trem
+286|01. Rosto e pescoço
+287|02. Olhos e expressão
+288|03. Cabelo
+289|04. Roupas
+290|05. Acessórios
+291|06. Fundo
+292|07. Moldura
+293|Anime
+294|Desenho de linhas estilo anime. A cada vez surgem um personagem e um cenário novos.
+295|Estação rural
+296|Pequena parada de trem
+297|Parada ao lado dos trilhos
+298|Pequeno porto
+299|Cais dos barcos de pesca
+300|Vila portuária
+301|Vila na colina à beira-mar
+302|Ladeira com vista para o mar
+303|Cumeeira da montanha
+304|Trilha entre nuvens
+305|Caminho pelas montanhas distantes
+306|Beco das tavernas
+307|Beco com lanternas
+308|Rua comercial antiga
+309|Grande árvore no campo
+310|Árvore solitária na colina
+311|Colina gramada
+312|Trilha na floresta
+313|Caminho entre árvores
+314|Floresta profunda
+315|Colina com farol
+316|Farol à beira-mar
+317|Farol no penhasco
+318|Barco na margem
+319|Margem tranquila
+320|Rio com uma ponte
+321|Sala de aula vazia
+322|Sala depois da aula
+323|Lugar junto à janela
+324|Quintal de casa antiga
+325|Casa antiga com caquizeiro
+326|Quintal com potes de barro
+327|Beco de escadas
+328|Escadaria na colina
+329|Escada dos gatos
+330|num dia claro
+331|sob o sol
+332|numa tarde de verão
+333|sob nuvens fofas
+334|ao pôr do sol
+335|ao entardecer
+336|na chuva
+337|com o som da chuva
+338|ao luar
+339|numa noite estrelada
+340|sob a neve
+341|na primeira neve
+342|num dia de vento
+343|com uma brisa passageira
+344|uma criança
+345|um menino de bicicleta
+346|uma avó
+347|um gato
+348|um filhote de cachorro
+349|duas pessoas caminhando lado a lado
+350|dois amigos
+351|uma criança e um gato
+352|uma menina
+353|01. Lugar e prédios
+354|02. Paisagem distante
+355|03. Árvores e grama
+356|04. Pessoas e animais
+357|05. Pequenos detalhes
+358|06. Céu e clima
+359|Também aparece {0}.
+360|{0}: uma paisagem.{1} Lugar, clima e pessoas se combinam de novo a cada vez.
+361|Lótus
+362|Sol
+363|Ondas
+364|Floco de neve
+365|Luz das estrelas
+366|Pétala
+367|Vento
+368|Luar
+369|01. Círculo central e anéis-guia
+370|0{0}. Anel {1}
+371|0{0}. Pétalas externas
+372|Mandala {0}
+373|Mandala
+374|Uma mandala de padrões que se repetem em círculo. Pinte com calma do centro para fora.
+375|Jogakbo (patchwork)
+376|O jogakbo é um patchwork coreano de retalhos de tecido. Pinte cada pedaço de uma cor diferente.
+377|Padrão chilbo
+378|O chilbo são círculos que se sobrepõem sem fim e simbolizam a boa sorte que não acaba.
+379|Porta de treliça floral
+380|Treliças de flores entalhadas em portas de templos e casas hanok. Pinte as flores entre a grade.
+381|Dancheong
+382|O dancheong decora os beirais de palácios e templos. Fica lindo com as cinco cores tradicionais (azul, vermelho, amarelo, branco e preto).
+383|01. Divida em grandes retalhos
+384|02. Costuras e retalhos pequenos
+385|01. Moldura externa
+386|02. Círculos sobrepostos
+387|03. Florzinhas nos círculos
+388|01. Moldura e treliça
+389|02. Uma flor em cada cruzamento
+390|03. Estames nos espaços
+391|01. Divida em faixas
+392|Motivo de lótus
+393|Padrão de pérolas
+394|Dentes de serra
+395|Faixa de losangos
+396|Padrões coreanos
+397|01. Perspectiva e paredes
+398|02. Móveis e objetos
+399|03. Moldura
+400|Sala ensolarada
+401|Cantinho do sofá
+402|Sala à tarde
+403|Poltrona de leitura
+404|Cadeira junto à janela
+405|Canto tranquilo do escritório
+406|Variado
+407|Interior
+408|Natureza
+409|Esboço · {0}
+410|Um cantinho aconchegante desenhado a lápis. Repare como as linhas de perspectiva se encontram num ponto.
+411|{0} (esboço)
+412|Só o desenho a lápis, antes da cor.
+413|Botânica e natureza
+414|Esboço
+415|Tarde clara
+416|Manhã nublada
+417|Começo do verão
+418|01. Esboço a lápis (casa e árvores)
+419|02. Primeira camada clara no céu e no chão
+420|03. Cor na casa e nas árvores
+421|04. Sombras para dar profundidade
+422|05. Nuvens e pétalas para finalizar
+423|Chalé na floresta · {0}
+424|Uma pequena paisagem rural que ganha vida quando a aquarela se espalha sobre o esboço.
+425|01. Alinhe os prédios a lápis
+426|02. Primeira camada no céu e na rua
+427|03. Uma cor de parede para cada prédio
+428|04. Janelas escuras e sombras
+429|05. Luzes quentes e vasos na janela
+430|Rua de lojas · {0}
+431|Um beco de estilo europeu com toldos e postes entre fileiras de prédios.
+432|01. Colina, casas e barcos
+433|02. Degradê de céu e mar
+434|03. Colinas verdes e telhados coloridos
+435|04. Reflexos na água
+436|05. Ondas brilhantes
+437|Vila portuária na colina · {0}
+438|Casas agrupadas na colina e barquinhos flutuando no mar.
+439|01. Ponte e margem
+440|02. Primeira camada no céu e no rio
+441|03. Ponte de pedra e árvores
+442|04. Sombra sob o arco e reflexos
+443|05. Brilhos na água
+444|Ponte de pedra sobre o rio · {0}
+445|Uma velha ponte de pedra cujos arcos se refletem no rio.
+446|rosa
+447|amarelo
+448|roxo
+449|vermelhão
+450|branco
+451|azul-celeste
+452|Margarida
+453|Tulipa
+454|Rosa
+455|Papoula
+456|01. Flor e nervuras com caneta fina
+457|02. Água suave no fundo
+458|03. Primeira cor nas pétalas e folhas
+459|04. Camadas para dar volume
+460|05. Estames e orvalho
+461|{1} em {0}
+462|Ilustração botânica com camadas de tinta clara sobre traços finos de caneta.
+463|01. Vaso e buquê
+464|02. Fundo claro de parede e mesa
+465|03. Flores, folhas e vaso
+466|04. Sombras e pétalas sobrepostas
+467|05. Brilho do vidro e estames
+468|Vaso junto à janela
+469|Um buquê de flores variadas em aquarela clara.
+470|01. Galhos redondos e folhas
+471|02. Fundo esfumado suave
+472|03. Dois verdes para as folhas
+473|04. Sombras nas frutinhas e folhas
+474|05. Luz nas frutinhas
+475|Guirlanda de folhas verdes
+476|Uma guirlanda de folhas entrelaçadas e frutinhas.
+477|pôr do sol laranja
+478|fim de tarde rosado
+479|crepúsculo dourado
+480|01. Horizonte e sol a carvão
+481|02. Céu em faixas grossas
+482|03. Sol poente e brilho
+483|04. Pinceladas de ondas
+484|05. Sombras de barcos e água brilhante
+485|Mar · {0}
+486|Uma pintura a óleo de céu ao pôr do sol e mar ondulante com pinceladas grossas.
+487|Trigal ao vento
+488|Campo de lavanda
+489|Campo de cevada verde
+490|01. Colinas e árvores a carvão
+491|02. Céu em redemoinho
+492|03. Verde das colinas distantes
+493|04. Pinceladas do campo ao vento
+494|05. Cipreste e florzinhas
+495|Um campo balançando ao vento sob um céu em redemoinho, com pinceladas curtas.
+496|01. Colinas, vila e estrelas a carvão
+497|02. Redemoinhos no céu noturno
+498|03. Lua e estrelas amarelas
+499|04. Vila adormecida e colinas
+500|05. Janelas acesas e cipreste
+501|Noite de estrelas em redemoinho
+502|Inspirado em Van Gogh: um céu noturno brilhante com pinceladas em redemoinho.
+503|madrugada
+504|meio-dia
+505|outono
+506|01. Montanhas e margem a carvão
+507|02. Pinceladas de céu claro
+508|03. Montanhas em camadas
+509|04. Reflexo das montanhas no lago
+510|05. Pinheiros e luz na água
+511|Lago sereno · {0}
+512|Uma paisagem a óleo de um lago calmo refletindo as montanhas.
+513|01. Contornos pretos grossos
+514|02. Raios de cores vivas
+515|03. Pontos de retícula
+516|04. Balão de explosão
+517|05. Letras grandes: BAM!
+518|Pop art {0}
+519|Pop art de gibi com um balão explodindo sobre um fundo de raios.
+520|01. Quadros e contornos grossos
+521|02. Uma cor primária por quadro
+522|03. Retícula de pontos
+523|04. Ícones e contornos
+524|05. Uma palavra no balão
+525|Adesivos pop art de {0} quadros
+526|Quadros de gibi com ícones pop como corações, lábios e raios.
+527|01. Contornos grossos
+528|02. Fundo de cor primária
+529|03. Pontos grandes
+530|04. Ícone principal
+531|05. Frase do balão
+532|{0} — Objeto pop
+533|Um pôster pop art com um grande ícone sobre um fundo de pontos.
+534|Iniciante
+535|Intermediário
+536|Avançado
+537|Criar novo desenho
+538|Mandalas
+539|Padrões coreanos
+540|Preencha com calma padrões que se repetem em círculo
+541|Jogakbo · Chilbo · Treliça floral · Dancheong
+542|Botânica
+543|Pop art
+544|Nível aleatório
+545|Relaxar
+546|Aprender vendo
+547|Desligar modo sono · {0}
+548|Modo sono
+549|Veja uma pintura surgir aos poucos, com a técnica do artista explicada a cada passo. Cada aula dura cerca de 3–4 minutos.
+550|Aulas
+551|Escolha uma aula
+552|{0} · cerca de {1} min
+553|Criar desenho com minha foto
+554|Ver outra obra
+555|Obras que você viu
+556|Veja de novo ou pinte as que você gostou
+557|Esboços das minhas fotos
+558|Qual desenho você quer colorir?
+559|Obras vistas
+560|Fechar aviso
+561|Modo sono ·
+562|restantes
+563|Desligar modo sono
+564|A tela escurece e um desenho surge devagar com o som suave do lápis. Quando o tempo acaba, o som diminui aos poucos e para.
