@@ -23,10 +23,10 @@ function must(src, a, b, count = 1) {
 html = must(html, "g=`${N(i,Po[c])} ${h}`", 'g=window.__TF("@scene",[N(i,Po[c]),h])');
 // 날짜 locale
 html = must(html, "toLocaleDateString(`ko-KR`)", "toLocaleDateString(window.__LOC)", 2);
-// 푸터 두 번째 줄 + 언어 선택
+// 푸터 두 번째 줄 (언어 선택은 상단 헤더로 옮김)
 html = must(html,
   "(0,O.jsx)(`span`,{children:`·`}),(0,O.jsx)(`span`,{children:`멍때리는 아틀리에`})]}),(0,O.jsx)(`div`,{className:`text-center sm:text-right text-stone-400`,children:`© 2026 아이디어믹스랩. All rights reserved.`})",
-  "(0,O.jsx)(`span`,{children:`·`}),(0,O.jsx)(`span`,{children:window.__T(\"@footer\")})]}),(0,O.jsx)(window.__AZLang,{R:C,J:O}),(0,O.jsx)(`div`,{className:`text-center sm:text-right text-stone-400`,children:window.__T(\"@copyright\")})");
+  "(0,O.jsx)(`span`,{children:`·`}),(0,O.jsx)(`span`,{children:window.__T(\"@footer\")})]}),(0,O.jsx)(`div`,{className:`text-center sm:text-right text-stone-400`,children:window.__T(\"@copyright\")})");
 // 번호 색칠 엔진(인라인 스크립트)의 이어 붙인 문장들
 html = must(html, "'내 사진 · ' + (now.getMonth() + 1) + '월 ' + now.getDate() + '일'",
   "window.__TF('내 사진 · {0}월 {1}일', [now.getMonth() + 1, now.getDate()])");

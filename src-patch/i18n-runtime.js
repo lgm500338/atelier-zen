@@ -61,13 +61,22 @@
     document.title = T('@title');
   } catch (e) {}
 
-  // 푸터의 언어 선택
+  // 상단 헤더의 언어 버튼 (음표 왼쪽) — 누르면 기기 기본 언어 목록이 열려요
+  var SHORT = { ko: '한', en: 'EN', ja: '日', 'zh-Hans': '简', 'zh-Hant': '繁', es: 'ES', pt: 'PT', de: 'DE', fr: 'FR', id: 'ID' };
   window.__AZLang = function (props) {
-    var J = props.J;
+    var J = props.J, sm = props.size === 'sm';
+    var ic = 14;
     return J.jsxs('label', {
-      style: { display: 'inline-flex', alignItems: 'center', gap: 6, color: '#78716c', fontSize: 12 },
+      className: 'relative flex items-center rounded-lg border bg-white border-stone-200 text-stone-700 hover:bg-stone-50 transition-colors cursor-pointer shrink-0',
+      style: { padding: sm ? '7px 8px' : '8px 6px', gap: sm ? 4 : 3 },
+      title: 'Language',
       children: [
-        J.jsx('span', { 'aria-hidden': 'true', children: '🌐' }),
+        J.jsxs('svg', { width: ic, height: ic, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', className: 'text-blue-700', 'aria-hidden': 'true', children: [
+          J.jsx('circle', { cx: 12, cy: 12, r: 10 }),
+          J.jsx('path', { d: 'M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20' }),
+          J.jsx('path', { d: 'M2 12h20' })
+        ] }),
+        J.jsx('span', { className: 'font-semibold leading-none', style: { fontSize: sm ? 11 : 10, letterSpacing: '-0.02em' }, children: SHORT[lang] || lang }),
         J.jsx('select', {
           'aria-label': 'Language',
           value: lang,
@@ -76,7 +85,7 @@
             var u = location.href.replace(/([?&])lang=[^&]*&?/, '$1').replace(/[?&]$/, '');
             if (u === location.href) location.reload(); else location.replace(u);
           },
-          style: { background: 'transparent', border: '1px solid #e7e5e4', borderRadius: 8, padding: '4px 6px', fontSize: 12, color: '#57534e' },
+          style: { position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: 0, cursor: 'pointer', fontSize: 16 },
           children: LANGS.map(function (l) { return J.jsx('option', { value: l[0], children: l[1] }, l[0]); })
         })
       ]
