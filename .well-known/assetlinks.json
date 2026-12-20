@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "net.ideafusionlab.atelierzen",
+        "sha256_cert_fingerprints": ["6D:D9:C5:2A:5D:6B:45:C0:A0:E5:CA:D4:10:27:63:12:9C:5C:6A:DD:32:5D:A4:67:5D:43:0D:E8:B4:23:97:21"]
+      }
+    }]
