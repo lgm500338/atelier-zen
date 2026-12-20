@@ -2558,7 +2558,7 @@ body{letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
           requestAnimationFrame(function(){requestAnimationFrame(function(){sl.style.opacity=1})});
           setInfo(a);setTimeout(function(){busy=false},900)},OUT)};
       img.onerror=function(){busy=false};
-      img.src=a.src||(BASE+a.id+'.jpg')}
+      srcOf(a).then(function(u){img.src=u}).catch(function(){busy=false})}
     function tick(now){if(dead)return;if(cur){var t=(playing?now:pausedAt)-start;
         var ps=cl(t/SK),pc=cl((t-SK)/CO),pk=cl((t-SK-CO*.4)/(HOLD+CO*.6));
         mask(cur._sk,ease(ps),90);mask(cur._img,ease(pc),120);
@@ -2581,6 +2581,11 @@ body{letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
   function loadList(){if(window.__AZM_DATA)return Promise.resolve(window.__AZM_DATA);
     if(!window.__AZM_P)window.__AZM_P=fetch(BASE+'list.json').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){window.__AZM_DATA=d;return d}).catch(function(e){window.__AZM_P=null;throw e});
     return window.__AZM_P}
+  var PK={};
+  function srcOf(a){if(a.src)return Promise.resolve(a.src);
+    if(a.p==null)return Promise.resolve(BASE+a.id+'.jpg');
+    if(!PK[a.p])PK[a.p]=fetch(BASE+'p'+a.p+'.json').then(function(r){if(!r.ok)throw r.status;return r.json()}).catch(function(e){PK[a.p]=null;throw e});
+    return PK[a.p].then(function(m){return m[a.id]})}
   window.__AZMaster=function(p){
     var R=p.R,J=p.J,ref=R.useRef(null);
     R.useEffect(function(){var off=null,gone=false,el=ref.current;
