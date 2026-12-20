@@ -1,0 +1,26 @@
+TAG={'Men':'남자','Women':'여인','Buddhism':'','Landscapes':'산수','Horses':'말','Birds':'새','Krishna':'크리슈나','Mountains':'산','Trees':'나무','Flowers':'꽃','Deities':'','Buddha':'부처','Elephants':'코끼리','Fish':'물고기','Bodhisattvas':'보살','Radha':'라다','Musical Instruments':'악기','Boats':'배','Demons':'악귀','Monkeys':'원숭이','Hinduism':'','Animals':'','Portraits':'','Poets':'시인','Swords':'칼','Tigers':'호랑이','Dogs':'개','Durga':'두르가','Hunting':'사냥','Lions':'사자','Peacocks':'공작','Boys':'소년','Goddess':'여신','Cows':'소','Beds':'','Cranes':'학','Chariots':'전차','Waterfalls':'폭포','Monks':'승려','Rivers':'강','Hookah':'','Kings':'왕','Deer':'사슴','Plants':'','Infants':'아기','Bow and Arrow':'활','Ducks':'오리','Battles':'전투','Couples':'연인','Musicians':'악사','Smoking':'','Snakes':'뱀','Children':'아이들','Snow':'눈','Geese':'기러기','Moon':'달','Eagles':'독수리','Dragons':'용','Bridges':'다리','Leaves':'','Gods':'신','Houses':'집','Dancing':'춤','Palaces':'궁전','Interiors':'','Boars':'멧돼지','Insects':'곤충','Vishnu':'비슈누','Dancers':'무희','Pavilions':'정자','Shiva':'시바','Bears':'곰','Queens':'왕비','Turtles':'거북','Human Figures':'','Fans':'부채','Mothers':'어머니','Poetry':'','Clouds':'구름','Donkeys':'당나귀','Lotuses':'연꽃','Female Nudes':'','Actors':'배우','Buffalos':'물소','Butterflies':'나비','Bamboo':'대나무','Cats':'고양이','Peonies':'모란','Princes':'왕자','Ganesha':'가네샤','Ox':'소','Mythical Creatures':'상상의 동물','Rabbits':'토끼','Heads':'','Waves':'파도','Umbrellas':'','Foxes':'여우','Hawks':'매','Chickens':'닭','Squirrels':'다람쥐','Roosters':'수탉','Profiles':'','Manjushri':'문수보살','Camels':'낙타','Death':'','Fountains':'분수','Lamps':'','Carriages':'수레','Buildings':'건물','Thrones':'','Serpents':'뱀','Cities':'도시','Hills':'언덕','Maitreya':'미륵보살','Games':'놀이','Servants':'','Owls':'부엉이','Roses':'장미','Frogs':'개구리','Lakes':'호수','Drums':'북','Bathing':'목욕','Bulls':'황소','Crowd':'','Parasols':'','Avalokiteshvara':'관음보살','Skulls':'','Vajrapani':'금강수보살','Army':'군대','Fireworks':'불꽃놀이','Lutes':'','Couches':'','Drinking':'','Fruit':'과일','Fire':'','Brahma':'브라마','Processions':'행렬','Rats':'쥐','Sports':'','Gardens':'정원','Food':'','Roads':'길','Soldiers':'병사','Falcons':'매','Shakyamuni':'석가모니','Bees':'벌','Baskets':'','Painting':'','Robes':'','Reading':'독서','Wrestling':'씨름','Working':'','Streams':'시내','Girls':'소녀','Tea':'차','Calligraphy':'','Emperors':'황제','Pheasants':'꿩','Crayfish':'가재','Winter':'겨울','Gourds':'박','Volcanoes':'화산','Kettles':'','Brushes':'','Fishing':'낚시','Parvati':'파르바티','Crocodiles':'악어','Parrots':'앵무새','Phoenix':'봉황','Narcissus':'수선화','Goats':'염소','Doves':'비둘기','Lovers':'연인','Swans':'백조','Autumn':'가을','Poppies':'양귀비꽃','Dawn':'새벽','Rain':'비','Night':'밤','Dragonflies':'잠자리','Grapes':'포도','Spring':'봄','Storms':'폭풍','Crabs':'게','Villages':'마을','Temples':'사원','Angels':'천사','Madonna and Child':'성모자','Snails':'달팽이','Pigeons':'비둘기','Strawberries':'딸기','Peaches':'복숭아','Cypresses':'측백나무','Vines':'덩굴','Beaches':'해변','Watermills':'물레방아','Castles':'성','Stupas':'탑','Weddings':'혼례'}
+OBJ={'Folio':'필사본 낱장','Hanging scroll':'족자','Hanging scrolls':'족자','Painting':'그림','Album leaf':'화첩 그림','Album leaves':'화첩 그림','Album':'화첩','Thangka':'탕카','Screen':'병풍','Screens':'병풍','Wall painting':'벽화','Manuscript':'필사본','Leaf from a Ragamala (?)':'라가말라 낱장','Page':'낱장','Leaf':'낱장','Folio fragment':'필사본 낱장 조각','Fan':'부채 그림','Votive plaque':'봉헌판'}
+DROP={'Initiation card','Manuscript cover','Manuscript covers','Book cover','Book covers','Drawing'}
+def jong(s):
+    c=s[-1]
+    return '가'<=c<='힣' and (ord(c)-0xAC00)%28!=0
+def subj(tags):
+    seen=[];people=False
+    for t in tags.split('|'):
+        if t in('Men','Women','Human Figures','Portraits','Profiles','Heads'):people=True
+        k=TAG.get(t,'')
+        if k and t not in('Men','Women') and k not in seen:seen.append(k)
+    if not seen and people:seen=['인물']
+    seen=seen[:2]
+    if len(seen)==2:return seen[0]+('과 ' if jong(seen[0]) else '와 ')+seen[1]
+    return seen[0] if seen else ''
+CTRY=[('Xinjiang','중국 신장'),('Dunhuang','중국 둔황'),('Tun Huang','둔황'),('China','중국'),('Chinese','중국'),('Japan','일본'),('Korea','한국'),('Tibet','티베트'),('Nepal','네팔'),('Kashmir','카슈미르'),('Sri Lanka','스리랑카'),('Thailand','태국'),('Myanmar','미얀마'),('Indonesia','인도네시아'),('Central Asia','중앙아시아'),('Bengal','인도'),('India','인도'),('Indian','인도'),('Peru','페루'),('Bolivia','볼리비아'),('Ecuador','에콰도르'),('Spanish','스페인'),('Italian','이탈리아'),('French','프랑스'),('Dutch','네덜란드'),('German','독일'),('British','영국'),('Netherlandish','네덜란드'),('Byzantine','비잔틴'),('Danish','덴마크'),('Islamic','이슬람')]
+PLACE=[('Gujarat','구자라트'),('Mewar','메와르'),('Bikaner','비카네르'),('Madurai','마두라이'),('Malwa','말와'),('Marwar','마르와르'),('Udaipur','우다이푸르'),('Guler','굴레르'),('Bundi','분디'),('Amber','암베르'),('Kangra','캉그라'),('Kotah','코타'),('Kota','코타'),('Jodhpur','조드푸르'),('Kishangarh','키샨가르'),('Nathadwara','나트드와라'),('Nathdwara','나트드와라'),('Thanjavur','탄자부르'),('Basohli','바소홀리'),('Mandi','만디'),('Jaipur','자이푸르'),('Bilaspur','빌라스푸르'),('Mankot','만코트'),('Kalighat','칼리가트'),('Tirupati','티루파티'),('Deccan','데칸'),('Delhi','델리·아그라'),('Kathmandu','카트만두'),('Cuzco','쿠스코'),('Quito','키토'),('Pahari','파하리 구릉'),('Punjab Hills','펀자브 구릉'),('Rajasthan','라자스탄')]
+def cult(c):
+    c=(c or '').strip()
+    if not c:return ''
+    k=next((v for w,v in CTRY if w in c),'')
+    if not k:return ''
+    p=next((v for w,v in PLACE if w in c),'')
+    q=' (추정)' if ('?' in c or 'probably' in c or ' or ' in c) else ''
+    return (k+(' '+p if p else ''))+q
