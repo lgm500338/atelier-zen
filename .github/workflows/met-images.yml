@@ -1,8 +1,5 @@
 name: Fetch masterpiece images
 on:
-  push:
-    branches: [masterpiece-images]
-    paths: ['tools/met/**', '.github/workflows/met-images.yml']
   workflow_dispatch:
 permissions:
   contents: write
