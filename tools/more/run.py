@@ -12,25 +12,31 @@ def get(url, data=None, tries=4):
         except Exception as e:
             err = e; time.sleep(3 * (k + 1))
     raise err
-part = os.environ.get('PART', 'all')
+part = os.environ.get('PART', 'aic')
 if part in ('all', 'aic'):
     fields = 'id,title,artist_title,artist_display,date_display,medium_display,dimensions,place_of_origin,style_title,image_id,thumbnail,is_public_domain,artwork_type_title,department_title'
     q = {"query": {"bool": {"must": [{"term": {"is_public_domain": True}}, {"term": {"artwork_type_id": 1}}, {"exists": {"field": "image_id"}}]}},
          "fields": fields.split(','), "limit": 100}
-    out, page, iiif = [], 1, None
-    while True:
-        q['page'] = page
-        try:
-            r = json.loads(get('https://api.artic.edu/api/v1/artworks/search', json.dumps(q).encode()))
-        except Exception as e:
-            print('aic stop', page, e); break
-        iiif = iiif or r.get('config', {}).get('iiif_url')
-        data = r.get('data', [])
-        out += [d for d in data if d.get('image_id') and d.get('is_public_domain')]
-        tot = r.get('pagination', {}).get('total', 0)
-        print('aic page', page, len(out), 'of', tot, flush=True)
-        if not data or page * 100 >= min(tot, 10000): break
-        page += 1; time.sleep(1.2)
+    prev = json.load(open('tools/more/aic.json')) if os.path.exists('tools/more/aic.json') else {'data': []}
+    out, iiif = list(prev['data']), prev.get('iiif_url')
+    have = {d['id'] for d in out}
+    for sort in (None, [{'id': 'asc'}], [{'id': 'desc'}]):
+      if sort: q['sort'] = sort
+      page = 1
+      while True:
+            q['page'] = page
+            try:
+                r = json.loads(get('https://api.artic.edu/api/v1/artworks/search', json.dumps(q).encode()))
+            except Exception as e:
+                print('aic stop', sort, page, e); break
+            iiif = iiif or r.get('config', {}).get('iiif_url')
+            data = r.get('data', [])
+            new = [d for d in data if d.get('image_id') and d.get('is_public_domain') and d['id'] not in have]
+            have |= {d['id'] for d in new}; out += new
+            tot = r.get('pagination', {}).get('total', 0)
+            print('aic page', page, len(out), 'of', tot, flush=True)
+            if not data or page * 100 >= min(tot, 1000): break
+            page += 1; time.sleep(1.2)
     json.dump({'iiif_url': iiif, 'data': out}, open('tools/more/aic.json', 'w'), ensure_ascii=False)
 if part in ('all', 'met'):
     ids = json.load(open('tools/more/met_ids.json'))
