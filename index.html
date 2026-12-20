@@ -2602,7 +2602,7 @@ body{letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
       meta.textContent=T('명화')+' · '+F(a,'a');h2.textContent=ti;orig.textContent=ti===a.o?'':(a.o||'');
       cnt.textContent=(i+1)+' / '+A.length;
       setTimeout(function(){if(dead)return;facts.textContent='';
-        var rows=[['연도',F(a,'y')],['작가',F(a,'a')],['생애',F(a,'bio')],['화풍',a.st],['재료',F(a,'m')],['크기',a.sz],['주제',a.tg]].concat((a.ex||[]).map(function(r){return [r[0],KO?r[1]:(r[2]||r[1])]})).concat([['소장',a.col==='aic'?T('시카고 미술관'):T('메트로폴리탄 미술관, 뉴욕')]]);
+        var rows=[['연도',F(a,'y')],['작가',F(a,'a')],['생애',F(a,'bio')],['화풍',a.st],['재료',F(a,'m')],['크기',KO||!a.sz?a.sz:a.sz.replace(/^그림 면 /,'Painted surface: ').replace(/^그림 /,'Image: ').replace(/^전체 /,'Overall: ').replace(/^종이 /,'Sheet: ').replace(/^판 /,'Panel: ')],['주제',a.tg]].concat((a.ex||[]).map(function(r){return [r[0],KO?r[1]:(r[2]||r[1])]})).concat([['소장',a.col==='aic'?T('시카고 미술관'):T('메트로폴리탄 미술관, 뉴욕')]]);
         rows.forEach(function(r){if(!r[1])return;var dt=E('dt','text-stone-400',null,T(r[0])),dd=E('dd','text-stone-800',r[0]==='생애'?{fontSize:'13px',color:'#78716c'}:null,r[1]);facts.append(dt,dd)});
         info.style.opacity=1},300)}
     function show(k){if(busy)return;busy=true;i=(k+A.length)%A.length;var a=A[ORD[i]];
